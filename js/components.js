@@ -1,5 +1,5 @@
 /* =============================================
-   COOPER LAW — SHARED COMPONENTS
+   COOPER LAW - SHARED COMPONENTS
    Nav, Footer, and utilities
    ============================================= */
 
@@ -219,7 +219,7 @@ function injectSkipLink() {
   });
   document.body.insertBefore(skipLink, document.body.firstChild);
 
-  // Ensure there's a #main-content target — find the first <main> or first major content section
+  // Ensure there's a #main-content target - find the first <main> or first major content section
   if (!document.getElementById('main-content')) {
     const target = document.querySelector('main') ||
                    document.querySelector('section') ||

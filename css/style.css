@@ -1,7 +1,7 @@
 /* =============================================
-   COOPER LAW — SHARED STYLES
+   COOPER LAW - SHARED STYLES
    cooperestateplanning.com
-   Updated May 2026 — new brand palette
+   Updated May 2026 - new brand palette
    ============================================= */
 
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap');
@@ -120,12 +120,16 @@ p:last-child { margin-bottom: 0; }
 .team-banner-icon svg { width: 22px; height: 22px; fill: none; stroke: var(--rose-dark); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .delivery-icon svg { width: 30px; height: 30px; fill: none; stroke: var(--rose-dark); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 
-/* ---- SECTION ACCENT ---- */
+/* ---- SECTION ACCENT ----
+   The little rule that used to sit before every eyebrow label was removed:
+   it read as a dash. Restore by un-commenting if that look is ever wanted back. */
+/*
 .eyebrow::before {
   content: ""; display: inline-block; width: 18px; height: 2px;
   background: var(--rose); vertical-align: middle; margin-right: 10px; border-radius: 2px;
 }
 .eyebrow.green::before { background: var(--green); }
+*/
 
 /* ---- CALLOUTS ---- */
 .callout {
