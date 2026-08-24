@@ -234,7 +234,7 @@
       highPct: 0.04,  // 4%
       flatMin: 1500,  // minimum baseline
       timeline: '6–18 months',
-      detail: 'Court fees, executor fees, and attorney fees &mdash; paid from the estate before your family receives anything. Kentucky probate ranges roughly 2–4% of the gross estate.'
+      detail: 'Court fees, executor fees, and attorney fees: all paid from the estate before your family receives anything. Kentucky probate ranges roughly 2–4% of the gross estate.'
     },
     IN: {
       name: 'Indiana',
@@ -257,7 +257,7 @@
   let currentState = 'KY';
 
   function formatMoney(n) {
-    if (n >= 1000000) return '$' + (n / 1000000).toFixed(n % 1000000 === 0 ? 0 : 1) + 'M';
+    if (n >= 1000000) return '$' + (n / 1000000).toFixed(n % 1000000 === 0 ? 0: 1) + 'M';
     if (n >= 1000) return '$' + Math.round(n / 1000).toLocaleString() + 'K';
     return '$' + Math.round(n).toLocaleString();
   }
@@ -268,7 +268,7 @@
 
   function parseEstate(str) {
     const cleaned = String(str).replace(/[^0-9]/g, '');
-    return cleaned ? parseInt(cleaned, 10) : 0;
+    return cleaned ? parseInt(cleaned, 10): 0;
   }
 
   function update() {

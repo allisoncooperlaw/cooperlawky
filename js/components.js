@@ -109,7 +109,7 @@ function renderFooter() {
   <div style="border-top:1px solid var(--border);margin-top:16px;padding-top:14px;max-width:var(--max-w);margin-left:auto;margin-right:auto">
     <p style="font-size:11px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--light);margin:0 0 6px">Estate planning service areas</p>
     <p style="font-size:12px;color:var(--mid);margin:0;line-height:1.9">
-      ${cities.map(c => `<a href="${base}${c.href}" style="color:var(--mid)">${c.label}</a>`).join(' &bull; ')} &mdash; serving families across Kentucky, Indiana &amp; Ohio
+      ${cities.map(c => `<a href="${base}${c.href}" style="color:var(--mid)">${c.label}</a>`).join(' &bull; ')} &bull; serving families across Kentucky, Indiana &amp; Ohio
     </p>
   </div>
   <div style="border-top:1px solid var(--border);margin-top:16px;padding-top:14px;max-width:var(--max-w);margin-left:auto;margin-right:auto">
@@ -147,11 +147,11 @@ function setupForm(formId, successId, endpoint) {
         form.style.display = 'none';
         document.getElementById(successId).style.display = 'block';
       } else {
-        btn.textContent = 'Something went wrong — please email allison@cooperlawky.com';
+        btn.textContent = 'Something went wrong. Please email allison@cooperlawky.com';
         btn.disabled = false;
       }
     } catch {
-      btn.textContent = 'Something went wrong — please email allison@cooperlawky.com';
+      btn.textContent = 'Something went wrong. Please email allison@cooperlawky.com';
       btn.disabled = false;
     }
   });
