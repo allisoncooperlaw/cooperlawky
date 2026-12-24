@@ -21,9 +21,9 @@
 .svc-philosophy .highlight { font-weight: 500; color: var(--dark); }
 
 .svc-section-label { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 8px; display: block; }
-.svc-section-label.pink { color: var(--rose); }
+.svc-section-label.pink { color: var(--rose-text); }
 .svc-section-label.green { color: var(--green); }
-.svc-section-label.orange { color: #E86A2C; }
+.svc-section-label.orange { color: #B8460E; }
 
 .svc-section-title { font-family: var(--serif); font-size: clamp(22px, 3vw, 30px); font-weight: 500; color: var(--dark); margin-bottom: 8px; line-height: 1.3; }
 
@@ -38,7 +38,7 @@
 .svc-card-emergency { border: 2px solid #E86A2C; background: #FFF4EE; }
 
 .svc-badge { display: inline-block; font-size: 10px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; padding: 4px 12px; border-radius: 20px; margin-bottom: 10px; }
-.svc-badge-popular { background: var(--rose-light); color: var(--rose); }
+.svc-badge-popular { background: var(--rose-light); color: var(--rose-text); }
 .svc-badge-emergency { background: #FAECE7; color: #993C1D; }
 
 .svc-card-name { font-family: var(--serif); font-size: 20px; font-weight: 500; color: var(--dark); margin-bottom: 4px; line-height: 1.3; }
@@ -47,14 +47,14 @@
 .svc-card-price { font-family: var(--serif); font-size: 28px; font-weight: 500; color: var(--dark); margin-bottom: 2px; }
 .svc-card-couple { font-size: 13px; color: var(--mid); font-weight: 500; margin-bottom: 4px; }
 .svc-card-timeline { font-size: 12px; color: var(--light); margin-bottom: 2px; }
-.svc-card-priority { font-size: 12px; color: var(--rose); font-weight: 500; }
-.svc-card-priority.orange { color: #E86A2C; }
+.svc-card-priority { font-size: 12px; color: var(--rose-text); font-weight: 500; }
+.svc-card-priority.orange { color: #B8460E; }
 
 .svc-card-includes { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--border-light); }
 .svc-card-includes-label { font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--light); margin-bottom: 8px; }
 .svc-card-item { font-size: 13px; color: var(--mid); padding: 4px 0; display: flex; align-items: flex-start; gap: 8px; line-height: 1.6; }
-.svc-card-item::before { content: "\2192"; color: var(--rose); flex-shrink: 0; font-weight: 500; }
-.svc-card-emergency .svc-card-item::before { color: #E86A2C; }
+.svc-card-item::before { content: "\2192"; color: var(--rose-text); flex-shrink: 0; font-weight: 500; }
+.svc-card-emergency .svc-card-item::before { color: #B8460E; }
 .svc-card-note { font-size: 12px; color: var(--light); font-style: italic; margin-top: 10px; line-height: 1.6; }
 
 /* Pricing details expand */
@@ -97,7 +97,7 @@
 <style>
 .breadcrumbs { max-width: var(--max-w); margin: 0 auto; padding: 14px 40px 0; font-size: 12px; color: var(--light); }
 .breadcrumbs a { color: var(--mid); text-decoration: none; }
-.breadcrumbs a:hover { color: var(--rose); }
+.breadcrumbs a:hover { color: var(--rose-text); }
 .breadcrumbs .sep { margin: 0 8px; color: var(--border); }
 .breadcrumbs .current { color: var(--dark); }
 @media (max-width: 768px) { .breadcrumbs { padding: 12px 20px 0; font-size: 11px; } }
@@ -129,7 +129,8 @@
 <body>
 
 <div id="nav-placeholder"></div>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span class="current">Estate Planning Services &amp; Turnaround Times</span></nav>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep" aria-hidden="true">/</span><span class="current">Estate Planning Services &amp; Turnaround Times</span></nav>
+<main id="main-content" tabindex="-1">
 
 <!-- HERO - PUNCHY -->
 <section class="section alt" style="padding:44px 0 36px">
@@ -151,7 +152,7 @@
     <div class="svc-grid svc-grid-3">
       <div class="svc-card">
         <div class="svc-card-name">Just one document</div>
-        <div class="svc-card-who">A single power of attorney, living will, or medical POA: drafted for Kentucky, Indiana, or Ohio and delivered with signing instructions. Already have a power of attorney? <a href="blog/does-your-power-of-attorney-do-what-you-think.html" style="color:var(--rose);font-weight:500">See what to check &rarr;</a></div>
+        <div class="svc-card-who">A single power of attorney, living will, or medical POA: drafted for Kentucky, Indiana, or Ohio and delivered with signing instructions. Already have a power of attorney? <a href="blog/does-your-power-of-attorney-do-what-you-think.html" style="color:var(--rose-text);font-weight:500">See what to check &rarr;</a></div>
         <div class="svc-card-timeline">1-2 weeks</div>
         <div class="svc-card-priority">Priority available: 48-72 hours</div>
       </div>
@@ -205,7 +206,7 @@
           <div class="svc-card-item">Medical POA / healthcare surrogate</div>
           <div class="svc-card-item">HIPAA authorization</div>
         </div>
-        <div class="svc-card-note">One thing to understand about will-based plans: assets pass through probate, the court-supervised process for distributing your estate. That&rsquo;s a tradeoff worth knowing about. During your consultation we&rsquo;ll talk through whether that tradeoff makes sense for your family or whether a trust-based plan fits better. Need it fast? Ask about <a href="emergency.html" style="color:#E86A2C;font-weight:500">Estate Planning 911</a>.</div>
+        <div class="svc-card-note">One thing to understand about will-based plans: assets pass through probate, the court-supervised process for distributing your estate. That&rsquo;s a tradeoff worth knowing about. During your consultation we&rsquo;ll talk through whether that tradeoff makes sense for your family or whether a trust-based plan fits better. Need it fast? Ask about <a href="emergency.html" style="color:#B8460E;font-weight:500">Estate Planning 911</a>.</div>
       </div>
 
       <div class="svc-card svc-card-featured">
@@ -254,14 +255,14 @@
         <div class="svc-card-name">Estate Planning 911</div>
         <div class="svc-card-who">Surgery next week. Health crisis. Parent in the hospital. You need documents now, not in six weeks.</div>
         <div class="svc-card-price">Flat fee &middot; quoted same day</div>
-        <div class="svc-card-timeline" style="color:#E86A2C;font-weight:500">48-72 hours</div>
+        <div class="svc-card-timeline" style="color:#B8460E;font-weight:500">48-72 hours</div>
         <div class="svc-card-includes">
           <div class="svc-card-includes-label">Two options</div>
           <div class="svc-card-item">Will-based 911 &bull; will + all essential documents + HIPAA</div>
           <div class="svc-card-item">Trust-based 911 (recommended) &bull; revocable trust + pour-over will + certificate of trust + funding instructions + all essential documents + HIPAA</div>
         </div>
         <div class="svc-card-note">Call and you&rsquo;ll have a flat fee the same day, before any work begins. Louisville area: Allison comes to you at hospitals, nursing facilities, rehab centers, and professional offices. House calls are not generally available. Remote clients: phone and video with electronic delivery and step-by-step signing and execution instructions.</div>
-        <a href="emergency.html" style="display:inline-block;margin-top:12px;font-size:13px;font-weight:500;color:#E86A2C">Learn more about Estate Planning 911 &rarr;</a>
+        <a href="emergency.html" style="display:inline-block;margin-top:12px;font-size:13px;font-weight:500;color:#B8460E">Learn more about Estate Planning 911 &rarr;</a>
       </div>
     </div>
   </div>
@@ -320,7 +321,7 @@
       </div>
     </div>
 
-    <p style="font-size:13px;color:var(--mid);margin-top:14px">All three tiers are discounted for clients under 25, and priced so cost isn&rsquo;t the reason families put this off. <a href="young-adults.html" style="color:var(--rose);font-weight:500">See full details on all three plans &rarr;</a></p>
+    <p style="font-size:13px;color:var(--mid);margin-top:14px">All three tiers are discounted for clients under 25, and priced so cost isn&rsquo;t the reason families put this off. <a href="young-adults.html" style="color:var(--rose-text);font-weight:500">See full details on all three plans &rarr;</a></p>
   </div>
 </section>
 
@@ -332,37 +333,37 @@
 
     <div class="addon-grid">
       <div class="addon-card">
-        <h4>Irrevocable trust add-on</h4>
+        <h4 role="heading" aria-level="2">Irrevocable trust add-on</h4>
         <div class="addon-price">Quoted at consultation</div>
         <p>Add to any Family Protection plan. For asset protection, Medicaid planning, or tax strategy. Includes certificate of trust and funding instructions.</p>
       </div>
       <div class="addon-card">
-        <h4>Standalone irrevocable trust</h4>
+        <h4 role="heading" aria-level="2">Standalone irrevocable trust</h4>
         <div class="addon-price">Quoted at consultation</div>
         <p>For clients with an existing base plan from another attorney. Most of these are quoted as a flat fee based on the structure you need, from a simple irrevocable trust through complex Medicaid, ILIT, and asset-protection planning. The most open-ended of them may be quoted hourly instead; either way you&rsquo;ll know which before anything starts.</p>
       </div>
       <div class="addon-card">
-        <h4>Miller Trust (Qualified Income Trust)</h4>
+        <h4 role="heading" aria-level="2">Miller Trust (Qualified Income Trust)</h4>
         <div class="addon-price">Quoted at consultation</div>
-        <p>For long-term-care Medicaid when monthly income is over the limit. I draft the document only, not the Medicaid planning, application, or funding. Kentucky, Indiana &amp; Ohio, typically 24-72 hours. Because every income situation is different, I quote a flat fee after a quick review. <a href="miller-trust.html" style="color:var(--rose);font-weight:500">Details &rarr;</a></p>
+        <p>For long-term-care Medicaid when monthly income is over the limit. I draft the document only, not the Medicaid planning, application, or funding. Kentucky, Indiana &amp; Ohio, typically 24-72 hours. Because every income situation is different, I quote a flat fee after a quick review. <a href="miller-trust.html" style="color:var(--rose-text);font-weight:500">Details &rarr;</a></p>
       </div>
       <div class="addon-card">
-        <h4>Quitclaim deed transfer</h4>
+        <h4 role="heading" aria-level="2">Quitclaim deed transfer</h4>
         <div class="addon-price">Quoted per deed</div>
         <p>Transfer real property into your trust. Most KY, IN, and OH counties. Preparation, filing, and confirmation included.</p>
       </div>
       <div class="addon-card">
-        <h4>On-site / bedside visit</h4>
+        <h4 role="heading" aria-level="2">On-site / bedside visit</h4>
         <div class="addon-price">Quoted at consultation</div>
         <p>When signing needs to come to you, a hospital, nursing facility, rehab center, or home in the Louisville area. I bring a mobile printer and full signing setup, so last-minute changes can be made and re-printed on the spot instead of forcing a second visit. This covers the visit itself, separate from turnaround speed; distance beyond the metro, after-hours, or multiple visits are quoted higher.</p>
       </div>
       <div class="addon-card">
-        <h4>Will / trust update</h4>
+        <h4 role="heading" aria-level="2">Will / trust update</h4>
         <div class="addon-price">Quoted at consultation</div>
         <p>Update a will or trust originally drafted by Cooper Law. New beneficiary, marriage, divorce, new child, etc. For documents drafted by another attorney, see consultation.</p>
       </div>
       <div class="addon-card">
-        <h4>Consultation</h4>
+        <h4 role="heading" aria-level="2">Consultation</h4>
         <div class="addon-price">Quoted at booking</div>
         <p>General estate planning consultation, document review of another attorney&rsquo;s work, trust funding review, or second opinion. One-hour minimum. Credited toward your engagement if you proceed within 30 days.</p>
       </div>
@@ -382,18 +383,18 @@
     <div class="delivery-grid">
       <div class="delivery-card">
         <div class="delivery-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="M4 7l8 5.5L20 7"/></svg></div>
-        <h4>Electronic delivery</h4>
+        <h4 role="heading" aria-level="2">Electronic delivery</h4>
         <p>Secure PDF with annotated signing instructions. Callout boxes show exactly what to sign, witness, and notarize. Print at home and execute.</p>
       </div>
       <div class="delivery-card">
         <div class="delivery-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v8l9 5 9-5V8"/><path d="M12 13v8"/></svg></div>
-        <h4>Mailed signing kit</h4>
+        <h4 role="heading" aria-level="2">Mailed signing kit</h4>
         <p>Printed documents mailed with tabbed signing instructions and signing stickers. Standard shipping included. Allow 3-5 additional days.</p>
         <p style="font-size:10px;color:var(--light);margin-top:8px;line-height:1.6;font-style:italic">Cooper Law&rsquo;s obligation is fulfilled upon delivery to the postal carrier. Clients with time-sensitive deadlines are strongly encouraged to choose electronic delivery.</p>
       </div>
       <div class="delivery-card">
         <div class="delivery-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17.5" cy="9" r="2.3"/><path d="M16 14c2.8 0 5 2 5 5"/></svg></div>
-        <h4>In-person signing</h4>
+        <h4 role="heading" aria-level="2">In-person signing</h4>
         <p>Louisville-area clients are welcome to schedule an in-person signing at the Cooper Law office. For hospitalized clients or clients in nursing facilities, Allison is available on-site by arrangement as a priced add-on (see On-site / bedside visit). House calls are not generally available.</p>
         <p style="font-size:10px;color:var(--light);margin-top:8px;line-height:1.6;font-style:italic">In-person signings are by appointment and subject to scheduling. Hospital and facility visits are limited to the Louisville area. Please mention your preference in your intake form.</p>
       </div>
@@ -409,19 +410,19 @@
 
     <div class="why-grid">
       <div class="why-card">
-        <h4>Triple-credential perspective</h4>
+        <h4 role="heading" aria-level="2">Triple-credential perspective</h4>
         <p>Allison holds a JD, CPA, and CFP&reg;: legal, tax, and financial planning coordinated in a single engagement, not three separate professionals.</p>
       </div>
       <div class="why-card">
-        <h4>Drafting is all I do</h4>
+        <h4 role="heading" aria-level="2">Drafting is all I do</h4>
         <p>No probate, no guardianship, no litigation, those go to referral partners who do them well. Staying out of the courtroom is exactly what keeps me available: no hearing can bump your documents down the queue. It&rsquo;s why one to two weeks is normal here, and 48-72 hours is possible at all.</p>
       </div>
       <div class="why-card">
-        <h4>Three-state coverage</h4>
+        <h4 role="heading" aria-level="2">Three-state coverage</h4>
         <p>Licensed in Kentucky, Indiana, and Ohio. Ideal for families with property or family across state lines.</p>
       </div>
       <div class="why-card">
-        <h4>On-site &amp; bedside signings</h4>
+        <h4 role="heading" aria-level="2">On-site &amp; bedside signings</h4>
         <p>For clients in a hospital, nursing facility, or rehab center in the Louisville area, Allison brings the signing to you, mobile printer included, so edits can be made on the spot. Available as an add-on when you need it.</p>
       </div>
     </div>
@@ -446,7 +447,7 @@
       <h2>A note on timelines</h2>
       <p>Standard timelines listed above are estimates that depend on client responsiveness, document complexity, and current caseload. The clock starts when Cooper Law has received all completed intake materials, not from the date of initial inquiry.</p>
       <p><strong style="color:var(--dark)">Priority Planning</strong> is available on select comprehensive packages. Priority engagements are completed within 5 business days of receiving all intake information and are subject to attorney availability. Priority is not available on Full Estate Plans due to the complexity of irrevocable trust structures.</p>
-      <p><strong style="color:#E86A2C">Estate Planning 911</strong> is a separate emergency service with a 48-72 hour turnaround. <a href="emergency.html" style="color:#E86A2C;font-weight:500">Learn more &rarr;</a></p>
+      <p><strong style="color:#B8460E">Estate Planning 911</strong> is a separate emergency service with a 48-72 hour turnaround. <a href="emergency.html" style="color:#B8460E;font-weight:500">Learn more &rarr;</a></p>
     </div>
   </div>
 </section>
@@ -456,9 +457,10 @@
   <h2>Ready to protect the people you love?</h2>
   <p>Submit a short intake form. Cooper Law responds within 2 business days under normal circumstances.</p>
   <a href="contact.html" class="btn btn-rose">Request a Consultation</a>
-  <p style="font-size:12px;color:rgba(255,255,255,0.7);margin-top:12px">Licensed in KY, IN &amp; OH</p>
+  <p style="font-size:12px;color:var(--mid);margin-top:12px">Licensed in KY, IN &amp; OH</p>
 </div>
 
+</main>
 <div id="footer-placeholder"></div>
 <script src="js/components.js"></script>
 </body>

@@ -18,7 +18,7 @@
 .quiz-wrap { max-width: 640px; margin: 0 auto; }
 .quiz-progress { display: flex; gap: 6px; margin-bottom: 32px; }
 .quiz-progress-dot { height: 4px; flex: 1; border-radius: 2px; background: var(--border); transition: background 0.3s; }
-.quiz-progress-dot.active { background: var(--rose); }
+.quiz-progress-dot.active { background: var(--rose-text); }
 .quiz-progress-dot.done { background: var(--rose-mid); }
 
 .quiz-question { display: none; animation: quizFadeIn 0.35s ease; }
@@ -43,21 +43,21 @@
 .quiz-result.active { display: block; }
 .quiz-result-card { background: #fff; border: 2px solid var(--rose); border-radius: var(--radius-lg); padding: 36px; text-align: center; }
 .quiz-result-card.green { border-color: var(--green); }
-.quiz-result-eyebrow { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rose); margin-bottom: 10px; }
+.quiz-result-eyebrow { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rose-text); margin-bottom: 10px; }
 .quiz-result-card.green .quiz-result-eyebrow { color: var(--green); }
 .quiz-result-name { font-family: var(--serif); font-size: 26px; font-weight: 500; color: var(--dark); margin-bottom: 6px; }
 .quiz-result-price { font-family: var(--serif); font-size: 42px; font-weight: 500; color: var(--dark); margin-bottom: 6px; }
 .quiz-result-fee { font-size: 12px; color: var(--light); font-style: italic; margin-bottom: 20px; }
 .quiz-result-includes { text-align: left; margin: 0 auto 24px; max-width: 420px; }
 .quiz-result-includes li { font-size: 14px; color: var(--mid); padding: 5px 0; border-top: 1px solid var(--border-light); list-style: none; }
-.quiz-result-includes li::before { content: "\2192\00a0"; color: var(--rose); }
+.quiz-result-includes li::before { content: "\2192\00a0"; color: var(--rose-text); }
 .quiz-result-card.green .quiz-result-includes li::before { color: var(--green); }
 .quiz-result-note { font-size: 13px; color: var(--mid); line-height: 1.7; margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--border-light); text-align: left; }
 
 .quiz-alt { margin-top: 24px; padding: 20px; background: var(--warm-white); border-radius: var(--radius-lg); text-align: left; }
 .quiz-alt h4 { font-family: var(--sans); font-size: 14px; font-weight: 500; color: var(--dark); margin-bottom: 6px; }
 .quiz-alt p { font-size: 13px; color: var(--mid); line-height: 1.7; margin: 0; }
-.quiz-alt a { color: var(--rose); font-weight: 500; }
+.quiz-alt a { color: var(--rose-text); font-weight: 500; }
 
 .quiz-restart { background: none; border: none; color: var(--light); font-size: 13px; cursor: pointer; margin-top: 20px; font-family: var(--sans); }
 .quiz-restart:hover { color: var(--mid); }
@@ -65,7 +65,7 @@
 <style>
 .breadcrumbs { max-width: var(--max-w); margin: 0 auto; padding: 14px 40px 0; font-size: 12px; color: var(--light); }
 .breadcrumbs a { color: var(--mid); text-decoration: none; }
-.breadcrumbs a:hover { color: var(--rose); }
+.breadcrumbs a:hover { color: var(--rose-text); }
 .breadcrumbs .sep { margin: 0 8px; color: var(--border); }
 .breadcrumbs .current { color: var(--dark); }
 @media (max-width: 768px) { .breadcrumbs { padding: 12px 20px 0; font-size: 11px; } }
@@ -94,7 +94,8 @@
 <body>
 
 <div id="nav-placeholder"></div>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span class="current">Which Estate Plan Is Right for You?</span></nav>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep" aria-hidden="true">/</span><span class="current">Which Estate Plan Is Right for You?</span></nav>
+<main id="main-content" tabindex="-1">
 
 <section class="section alt" style="padding-bottom: 32px;">
   <div class="container">
@@ -109,7 +110,7 @@
     <div class="quiz-wrap">
 
       <!-- Progress bar -->
-      <div class="quiz-progress" id="quizProgress">
+      <div class="quiz-progress" id="quizProgress" aria-hidden="true">
         <div class="quiz-progress-dot active"></div>
         <div class="quiz-progress-dot"></div>
         <div class="quiz-progress-dot"></div>
@@ -123,22 +124,22 @@
         <p class="quiz-sub">Pick the one that fits best. You can always go back.</p>
         <div class="quiz-options">
           <button class="quiz-opt" onclick="goResult('young-adult')">
-            <span class="quiz-opt-icon">&#127891;</span>
+            <span class="quiz-opt-icon" aria-hidden="true">&#127891;</span>
             <div><div class="quiz-opt-label">My child is turning 18 or heading to college</div>
             <div class="quiz-opt-desc">POA, medical directive, and HIPAA so you can still help if something happens.</div></div>
           </button>
           <button class="quiz-opt" onclick="goResult('priority')">
-            <span class="quiz-opt-icon">&#9889;</span>
+            <span class="quiz-opt-icon" aria-hidden="true">&#9889;</span>
             <div><div class="quiz-opt-label">I need documents fast</div>
             <div class="quiz-opt-desc">Surgery coming up, travel, diagnosis, or just can&rsquo;t wait weeks.</div></div>
           </button>
           <button class="quiz-opt" onclick="goResult('standalone')">
-            <span class="quiz-opt-icon">&#128196;</span>
+            <span class="quiz-opt-icon" aria-hidden="true">&#128196;</span>
             <div><div class="quiz-opt-label">I just need one or two specific documents</div>
             <div class="quiz-opt-desc">A standalone will, POA, living will, or medical POA, not a full plan.</div></div>
           </button>
           <button class="quiz-opt" onclick="goTo('q2')">
-            <span class="quiz-opt-icon">&#128220;</span>
+            <span class="quiz-opt-icon" aria-hidden="true">&#128220;</span>
             <div><div class="quiz-opt-label">I want to set up a complete estate plan</div>
             <div class="quiz-opt-desc">Will, trust, POA, directives, the whole thing, done right.</div></div>
           </button>
@@ -148,20 +149,20 @@
       <!-- Q2: Probate -->
       <div class="quiz-question" id="q2">
         <h2>Do you want your estate to skip probate?</h2>
-        <p class="quiz-sub">Probate is the court process that distributes your assets after death. It&rsquo;s public, takes 6-24 months, and typically costs 2-4% of the estate. A trust avoids it entirely.</p>
+        <p class="quiz-sub">Probate is the court process that distributes your assets after death. It often takes six months or more, it costs money, and the will becomes public. A properly funded trust can avoid it.</p>
         <div class="quiz-options">
           <button class="quiz-opt" onclick="goResult('will-based')">
-            <span class="quiz-opt-icon">&#128221;</span>
+            <span class="quiz-opt-icon" aria-hidden="true">&#128221;</span>
             <div><div class="quiz-opt-label">I&rsquo;m okay with probate, just give me a solid will</div>
             <div class="quiz-opt-desc">Will + all ancillary documents. Simple, effective, less expensive.</div></div>
           </button>
           <button class="quiz-opt" onclick="goTo('q3')">
-            <span class="quiz-opt-icon">&#127968;</span>
+            <span class="quiz-opt-icon" aria-hidden="true">&#127968;</span>
             <div><div class="quiz-opt-label">Yes. I want a trust to avoid probate</div>
             <div class="quiz-opt-desc">Revocable trust + pour-over will + all ancillary documents.</div></div>
           </button>
           <button class="quiz-opt" onclick="goTo('q3')">
-            <span class="quiz-opt-icon">&#10067;</span>
+            <span class="quiz-opt-icon" aria-hidden="true">&#10067;</span>
             <div><div class="quiz-opt-label">I&rsquo;m not sure yet</div>
             <div class="quiz-opt-desc">That&rsquo;s okay, let&rsquo;s keep going and I&rsquo;ll explain the options.</div></div>
           </button>
@@ -175,12 +176,12 @@
         <p class="quiz-sub">Couples share some documents but each person needs their own will, POA, and directives.</p>
         <div class="quiz-options">
           <button class="quiz-opt" onclick="goResult('family-single')">
-            <span class="quiz-opt-icon">&#128100;</span>
+            <span class="quiz-opt-icon" aria-hidden="true">&#128100;</span>
             <div><div class="quiz-opt-label">Individual</div>
             <div class="quiz-opt-desc">Planning for myself only.</div></div>
           </button>
           <button class="quiz-opt" onclick="goTo('q4')">
-            <span class="quiz-opt-icon">&#128101;</span>
+            <span class="quiz-opt-icon" aria-hidden="true">&#128101;</span>
             <div><div class="quiz-opt-label">Couple</div>
             <div class="quiz-opt-desc">Planning together with my spouse or partner.</div></div>
           </button>
@@ -194,17 +195,17 @@
         <p class="quiz-sub">This determines which trust structure makes sense. Don&rsquo;t worry if you&rsquo;re not sure, pick your best guess and we&rsquo;ll confirm during the planning process.</p>
         <div class="quiz-options">
           <button class="quiz-opt" onclick="goResult('couple-joint')">
-            <span class="quiz-opt-icon">&#129309;</span>
+            <span class="quiz-opt-icon" aria-hidden="true">&#129309;</span>
             <div><div class="quiz-opt-label">Mostly shared</div>
             <div class="quiz-opt-desc">Joint bank accounts, shared property, same beneficiaries. A joint trust works well.</div></div>
           </button>
           <button class="quiz-opt" onclick="goResult('couple-individual')">
-            <span class="quiz-opt-icon">&#128257;</span>
+            <span class="quiz-opt-icon" aria-hidden="true">&#128257;</span>
             <div><div class="quiz-opt-label">Mostly separate</div>
             <div class="quiz-opt-desc">Blended family, different beneficiaries, or significant separate property. Individual trusts are better.</div></div>
           </button>
           <button class="quiz-opt" onclick="goResult('couple-both')">
-            <span class="quiz-opt-icon">&#127775;</span>
+            <span class="quiz-opt-icon" aria-hidden="true">&#127775;</span>
             <div><div class="quiz-opt-label">It&rsquo;s complicated</div>
             <div class="quiz-opt-desc">Some shared, some separate, or you&rsquo;re just not sure. Maximum flexibility.</div></div>
           </button>
@@ -231,7 +232,7 @@
             <li>HIPAA authorization</li>
           </ul>
           <a href="contact.html" class="btn btn-rose">Request a Consultation</a>
-          <div class="quiz-result-note">If your child&rsquo;s home state is KY, IN, or OH, we can prepare their documents regardless of where they attend school. <a href="young-adults.html" style="color:var(--rose)">Learn more &rarr;</a></div>
+          <div class="quiz-result-note">If your child&rsquo;s home state is KY, IN, or OH, we can prepare their documents regardless of where they attend school. <a href="young-adults.html" style="color:var(--rose-text)">Learn more &rarr;</a></div>
         </div>
         <button class="quiz-restart" onclick="restart()">&larr; Start over</button>
       </div>
@@ -267,10 +268,10 @@
             <li>Ancillary bundle (all 3, no will)</li>
           </ul>
           <a href="contact.html" class="btn btn-rose">Request a Consultation</a>
-          <div class="quiz-result-note">Priority turnaround of 48-72 hours is available. <a href="services.html" style="color:var(--rose)">See all services &rarr;</a></div>
+          <div class="quiz-result-note">Priority turnaround of 48-72 hours is available. <a href="services.html" style="color:var(--rose-text)">See all services &rarr;</a></div>
         </div>
         <div class="quiz-alt">
-          <h4>Worth considering</h4>
+          <h4 role="heading" aria-level="3">Worth considering</h4>
           <p>A will-based plan includes the will <em>plus</em> all three ancillary documents, for meaningfully less than buying the will and the bundle separately. Most clients find it&rsquo;s the better value. <a href="services.html">Compare packages &rarr;</a></p>
         </div>
         <button class="quiz-restart" onclick="restart()">&larr; Start over</button>
@@ -289,7 +290,7 @@
             <li>Medical POA / healthcare surrogate</li>
           </ul>
           <a href="contact.html" class="btn btn-rose">Request a Consultation</a>
-          <div class="quiz-result-note">This plan goes through probate. If you own a home or want to keep your affairs private, a <a href="services.html" style="color:var(--rose)">trust-based Family Protection Plan</a> gives your family the best chance to avoid probate.</div>
+          <div class="quiz-result-note">This plan goes through probate. If you own a home or want to keep your affairs private, a <a href="services.html" style="color:var(--rose-text)">trust-based Family Protection Plan</a> gives your family the best chance to avoid probate.</div>
         </div>
         <button class="quiz-restart" onclick="restart()">&larr; Start over</button>
       </div>
@@ -308,7 +309,7 @@
             <li>Medical POA / healthcare surrogate</li>
           </ul>
           <a href="contact.html" class="btn btn-rose">Request a Consultation</a>
-          <div class="quiz-result-note">Need asset protection beyond probate avoidance? An irrevocable trust add-on provides creditor protection and long-term care shielding. <a href="services.html" style="color:var(--rose)">See all options &rarr;</a></div>
+          <div class="quiz-result-note">Need asset protection beyond probate avoidance? An irrevocable trust add-on provides creditor protection and long-term care shielding. <a href="services.html" style="color:var(--rose-text)">See all options &rarr;</a></div>
         </div>
         <button class="quiz-restart" onclick="restart()">&larr; Start over</button>
       </div>
@@ -346,7 +347,7 @@
             <li>Medical POAs for both</li>
           </ul>
           <a href="contact.html" class="btn btn-rose">Request a Consultation</a>
-          <div class="quiz-result-note">Best for blended families, different beneficiary wishes, or significant separate property. <a href="services.html" style="color:var(--rose)">See all couple options &rarr;</a></div>
+          <div class="quiz-result-note">Best for blended families, different beneficiary wishes, or significant separate property. <a href="services.html" style="color:var(--rose-text)">See all couple options &rarr;</a></div>
         </div>
         <button class="quiz-restart" onclick="restart()">&larr; Start over</button>
       </div>
@@ -365,7 +366,7 @@
             <li>Directives for both</li>
           </ul>
           <a href="contact.html" class="btn btn-rose">Request a Consultation</a>
-          <div class="quiz-result-note">This is the most comprehensive option for couples. It gives you shared planning where it makes sense and individual control where it doesn&rsquo;t. <a href="services.html" style="color:var(--rose)">See all options &rarr;</a></div>
+          <div class="quiz-result-note">This is the most comprehensive option for couples. It gives you shared planning where it makes sense and individual control where it doesn&rsquo;t. <a href="services.html" style="color:var(--rose-text)">See all options &rarr;</a></div>
         </div>
         <button class="quiz-restart" onclick="restart()">&larr; Start over</button>
       </div>
@@ -381,11 +382,19 @@
   <a href="contact.html" class="btn btn-rose">Request a Consultation</a>
 </div>
 
+</main>
 <div id="footer-placeholder"></div>
 <script src="js/components.js"></script>
 <script>
 const questions = ['q1','q2','q3','q4'];
 let history = ['q1'];
+
+// Send keyboard and screen reader users to the new question or result
+function focusPanel(el) {
+  if (!el) return;
+  el.setAttribute('tabindex', '-1');
+  el.focus({ preventScroll: true });
+}
 
 function goTo(id) {
   // Hide all
@@ -399,6 +408,7 @@ function goTo(id) {
     // Force reflow for animation
     void target.offsetWidth;
     target.classList.add('active');
+    focusPanel(target);
   }
   // Track history
   if (history[history.length - 1] !== id) history.push(id);
@@ -413,6 +423,7 @@ function goResult(resultId) {
   if (result) {
     void result.offsetWidth;
     result.classList.add('active');
+    focusPanel(result);
   }
   // Fill all progress dots
   document.querySelectorAll('.quiz-progress-dot').forEach(dot => {
@@ -436,6 +447,7 @@ function restart() {
     el.classList.remove('active');
   });
   document.getElementById('q1').classList.add('active');
+  focusPanel(document.getElementById('q1'));
   document.querySelectorAll('.quiz-progress-dot').forEach((dot, i) => {
     dot.classList.remove('done');
     if (i === 0) dot.classList.add('active');

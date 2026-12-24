@@ -43,7 +43,7 @@
 <link rel="stylesheet" href="../css/style.css">
 <style>
 .post-hero { padding: 52px 0 40px; background: var(--warm-white); border-bottom: 1px solid var(--border-light); }
-.post-tag { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rose); margin-bottom: 12px; display: block; }
+.post-tag { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rose-text); margin-bottom: 12px; display: block; }
 .post-title { font-family: var(--serif); font-size: clamp(26px, 4vw, 42px); font-weight: 500; line-height: 1.25; margin-bottom: 12px; color: var(--dark); max-width: 720px; }
 .post-subtitle { font-size: 16px; color: var(--mid); line-height: 1.7; max-width: 640px; margin-bottom: 20px; }
 .post-meta { font-size: 12px; color: var(--light); display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
@@ -71,7 +71,7 @@
 .related-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 20px; max-width: 720px; margin-left: auto; margin-right: auto; }
 .related-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 18px; text-decoration: none; display: block; }
 .related-card:hover { box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
-.related-card .tag { font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--rose); margin-bottom: 6px; display: block; }
+.related-card .tag { font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--rose-text); margin-bottom: 6px; display: block; }
 .related-card h4 { font-family: var(--serif); font-size: 16px; font-weight: 500; color: var(--dark); line-height: 1.35; }
 @media (max-width: 700px) {
   .post-body { padding: 32px 20px; }
@@ -82,7 +82,7 @@
 <style>
 .breadcrumbs { max-width: var(--max-w); margin: 0 auto; padding: 14px 40px 0; font-size: 12px; color: var(--light); }
 .breadcrumbs a { color: var(--mid); text-decoration: none; }
-.breadcrumbs a:hover { color: var(--rose); }
+.breadcrumbs a:hover { color: var(--rose-text); }
 .breadcrumbs .sep { margin: 0 8px; color: var(--border); }
 .breadcrumbs .current { color: var(--dark); }
 @media (max-width: 768px) { .breadcrumbs { padding: 12px 20px 0; font-size: 11px; } }
@@ -117,6 +117,7 @@
 <body>
 
 <div id="nav-placeholder" data-base="../"></div>
+<main id="main-content" tabindex="-1">
 
 <div class="post-hero">
   <div class="container">
@@ -143,7 +144,7 @@
 
   <p>A will is a legal document that says who gets your property when you die. If you have minor children, it also names the person you want to raise them, their guardian. That guardian designation is one of the most important things a will does, and it&rsquo;s something a trust alone cannot accomplish.</p>
 
-  <p>After you die, your will goes through <strong>probate</strong>, a court-supervised process where a judge validates the will, creditors are notified, and your assets are distributed according to your instructions. This is public, it takes time (six months to two years is typical), and it costs money (usually 2-4% of the estate in fees).</p>
+  <p>After you die, your will goes through <strong>probate</strong>, a court-supervised process where a judge validates the will, creditors are notified, and your assets are distributed according to your instructions. The will becomes public, the process often takes six months or more, and it costs money: court costs, attorney fees, and pay for the executor.</p>
 
   <p>If you die without a will, your state&rsquo;s default rules decide who gets what. This is called dying &ldquo;intestate,&rdquo; and the results often don&rsquo;t match what the person would have chosen.</p>
 
@@ -161,9 +162,9 @@
 
   <h3>With a will only</h3>
 
-  <p>Your family files the will with the probate court. A judge appoints an executor. Creditors are notified and given time to make claims. Your assets are frozen during this process. Your family waits. Eventually, months or years later, the court approves distribution and your beneficiaries receive their inheritance.</p>
+  <p>Your family files the will with the probate court. A judge appoints an executor. Creditors are notified and given time to make claims. Many assets can&rsquo;t be handed out right away. Your family waits. Eventually, months or years later, the court approves distribution and your beneficiaries receive their inheritance.</p>
 
-  <p>Everything about your estate is public record. What you owned, what you owed, who got what, anyone can look it up.</p>
+  <p>Your will becomes public, and anyone can read it. How much of the rest is open depends on your state. <a href="kentucky-probate-privacy-2026.html" style="color:var(--rose-text);font-weight:500">Kentucky recently sealed some of the financial filings.</a></p>
 
   <h3>With a trust</h3>
 
@@ -205,7 +206,7 @@
 
   <p>People often assume a trust is dramatically more expensive than a will. The difference is smaller than most people think, especially when you compare it to the cost of probate.</p>
 
-  <p>The upfront difference between a will-based plan and a trust-based plan at Cooper Law is modest, and almost always smaller than the $10,000-$20,000+ that probate can cost your family on even a modest estate. Both are quoted as a flat fee before any work begins, see the <a href="../services.html" style="color:var(--rose);font-weight:500">services page</a>.</p>
+  <p>The upfront difference between a will-based plan and a trust-based plan at Cooper Law is modest, and worth weighing against what probate could cost your family later. Both are quoted as a flat fee before any work begins, see the <a href="../services.html" style="color:var(--rose-text);font-weight:500">services page</a>.</p>
 
   <p>The upfront investment in a trust almost always saves your family significantly more in avoided probate costs, delays, and stress.</p>
 
@@ -258,6 +259,7 @@
   </div>
 </div>
 
+</main>
 <div id="footer-placeholder"></div>
 <script src="../js/components.js"></script>
 <script>

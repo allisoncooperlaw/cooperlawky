@@ -15,17 +15,17 @@
 <link rel="stylesheet" href="css/style.css">
 <style>
 /* Emergency page accent colors */
-.emg-accent { color: #E86A2C; }
+.emg-accent { color: #B8460E; }
 .emg-bg { background: #FFF4EE; }
-.emg-border { border-color: #E86A2C; }
+.emg-border { border-color: #B8460E; }
 
 /* Hero */
 .emg-hero { padding: 56px 0 48px; background: #FFF4EE; border-bottom: 3px solid #E86A2C; }
 .emg-hero .container { max-width: var(--max-w); margin: 0 auto; padding: 0 40px; }
-.emg-eyebrow { font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: #E86A2C; margin-bottom: 12px; display: block; }
+.emg-eyebrow { font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: #B8460E; margin-bottom: 12px; display: block; }
 .emg-headline { font-family: var(--serif); font-size: clamp(28px, 4.5vw, 44px); font-weight: 500; color: var(--dark); line-height: 1.2; margin-bottom: 12px; }
 .emg-sub { font-size: 17px; color: var(--mid); line-height: 1.7; margin-bottom: 20px; max-width: 600px; }
-.emg-phone { display: inline-flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 500; color: #E86A2C; text-decoration: none; margin-bottom: 8px; }
+.emg-phone { display: inline-flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 500; color: #B8460E; text-decoration: none; margin-bottom: 8px; }
 .emg-phone:hover { text-decoration: underline; }
 .emg-or { font-size: 13px; color: var(--light); margin: 8px 0; }
 
@@ -45,10 +45,10 @@
 .emg-pkg-name { font-family: var(--serif); font-size: 22px; font-weight: 500; color: var(--dark); margin-bottom: 4px; }
 .emg-pkg-desc { font-size: 13px; color: var(--mid); line-height: 1.7; margin-bottom: 14px; }
 .emg-pkg-price { font-family: var(--serif); font-size: 32px; font-weight: 500; color: var(--dark); margin-bottom: 2px; }
-.emg-pkg-time { font-size: 13px; font-weight: 500; color: #E86A2C; margin-bottom: 14px; }
+.emg-pkg-time { font-size: 13px; font-weight: 500; color: #B8460E; margin-bottom: 14px; }
 .emg-pkg-items { border-top: 1px solid var(--border-light); padding-top: 12px; }
 .emg-pkg-item { font-size: 13px; color: var(--mid); padding: 4px 0; display: flex; align-items: flex-start; gap: 8px; line-height: 1.6; }
-.emg-pkg-item::before { content: "\2192"; color: #E86A2C; flex-shrink: 0; font-weight: 500; }
+.emg-pkg-item::before { content: "\2192"; color: #B8460E; flex-shrink: 0; font-weight: 500; }
 .emg-pkg-note { font-size: 12px; color: var(--light); font-style: italic; margin-top: 12px; line-height: 1.6; }
 
 /* How she comes to you */
@@ -60,7 +60,7 @@
 /* Steps */
 .emg-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 24px; }
 .emg-step { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 22px; text-align: center; }
-.emg-step-num { font-family: var(--serif); font-size: 28px; font-weight: 500; color: #E86A2C; margin-bottom: 8px; }
+.emg-step-num { font-family: var(--serif); font-size: 28px; font-weight: 500; color: #B8460E; margin-bottom: 8px; }
 .emg-step h4 { font-family: var(--sans); font-size: 14px; font-weight: 500; color: var(--dark); margin-bottom: 6px; }
 .emg-step p { font-size: 12px; color: var(--mid); line-height: 1.6; }
 
@@ -80,7 +80,7 @@
 <style>
 .breadcrumbs { max-width: var(--max-w); margin: 0 auto; padding: 14px 40px 0; font-size: 12px; color: var(--light); }
 .breadcrumbs a { color: var(--mid); text-decoration: none; }
-.breadcrumbs a:hover { color: var(--rose); }
+.breadcrumbs a:hover { color: var(--rose-text); }
 .breadcrumbs .sep { margin: 0 8px; color: var(--border); }
 .breadcrumbs .current { color: var(--dark); }
 @media (max-width: 768px) { .breadcrumbs { padding: 12px 20px 0; font-size: 11px; } }
@@ -109,7 +109,8 @@
 <body>
 
 <div id="nav-placeholder"></div>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span class="current">Estate Planning 911 | Emergency Wills &amp; Trusts in 48-72 Hours</span></nav>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep" aria-hidden="true">/</span><span class="current">Estate Planning 911 | Emergency Wills &amp; Trusts in 48-72 Hours</span></nav>
+<main id="main-content" tabindex="-1">
 
 <!-- HERO -->
 <div class="emg-hero">
@@ -132,32 +133,32 @@
     <div class="emg-scenarios">
       <div class="emg-scenario">
         <div class="emg-scenario-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7.5" width="16" height="12" rx="2"/><path d="M9 7.5V6a2 2 0 012-2h2a2 2 0 012 2v1.5"/><path d="M12 11v5"/><path d="M9.5 13.5h5"/></svg></div>
-        <h4>Facing surgery</h4>
+        <h4 role="heading" aria-level="3">Facing surgery</h4>
         <p>Surgery is scheduled and you don&rsquo;t have estate planning documents in place. A power of attorney and advance directive make sure someone you trust can make decisions if you&rsquo;re unable to, and your family isn&rsquo;t left guessing.</p>
       </div>
       <div class="emg-scenario">
         <div class="emg-scenario-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l2-5 3 10 2.5-5H21"/></svg></div>
-        <h4>Serious diagnosis</h4>
+        <h4 role="heading" aria-level="3">Serious diagnosis</h4>
         <p>A new diagnosis changes everything, including how urgently you need documents in place. Allison works quickly to protect you and your family while you focus on what matters most: your health.</p>
       </div>
       <div class="emg-scenario">
         <div class="emg-scenario-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L3 10.5l6.5 2.5L12 20l3-6 6-11z"/><path d="M9.5 13L21 3"/></svg></div>
-        <h4>International travel</h4>
+        <h4 role="heading" aria-level="3">International travel</h4>
         <p>Heading abroad without documents means no one can access your accounts, make medical decisions, or handle emergencies back home on your behalf. Get covered before you leave.</p>
       </div>
       <div class="emg-scenario">
         <div class="emg-scenario-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg></div>
-        <h4>Parent in a facility</h4>
+        <h4 role="heading" aria-level="3">Parent in a facility</h4>
         <p>A parent in a nursing home or long-term care facility without a power of attorney creates a legal crisis for the whole family. Allison can come to the facility to get documents executed, if your parent still has the capacity to sign.</p>
       </div>
       <div class="emg-scenario">
         <div class="emg-scenario-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></div>
-        <h4>Long overdue</h4>
+        <h4 role="heading" aria-level="3">Long overdue</h4>
         <p>You&rsquo;ve been meaning to do this for years. Something just made it urgent, a friend&rsquo;s experience, a news story, a close call. Whatever it was, you&rsquo;re here now. Let&rsquo;s get it done.</p>
       </div>
       <div class="emg-scenario">
         <div class="emg-scenario-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S4 15 4 9.5A4.5 4.5 0 0112 6a4.5 4.5 0 018 3.5C20 15 12 20 12 20z"/></svg></div>
-        <h4>Family crisis</h4>
+        <h4 role="heading" aria-level="3">Family crisis</h4>
         <p>A sudden loss, a family emergency, a loved one declining. When your family needs documents now, not in six weeks, Estate Planning 911 is built for this moment.</p>
       </div>
     </div>
@@ -211,9 +212,9 @@
 
     <!-- EMERGENCY PREMIUM JUSTIFICATION -->
     <div style="margin-top:28px;background:#fff;border:1px solid var(--border);border-radius:var(--radius-lg);padding:24px 28px;max-width:760px">
-      <h4 style="font-family:var(--sans);font-size:15px;font-weight:500;color:var(--dark);margin-bottom:10px">Why emergency planning costs more than standard planning</h4>
+      <h4 role="heading" aria-level="3" style="font-family:var(--sans);font-size:15px;font-weight:500;color:var(--dark);margin-bottom:10px">Why emergency planning costs more than standard planning</h4>
       <p style="font-size:14px;color:var(--mid);line-height:1.75;margin-bottom:10px">Three reasons. <strong style="color:var(--dark)">Compressed timeline</strong>: drafting and reviewing a complete plan in 48-72 hours means rearranging my standard calendar and putting your file at the front of every queue. <strong style="color:var(--dark)">Off-hours work</strong>: emergency engagements often involve evening and weekend drafting. <strong style="color:var(--dark)">Direct logistical coordination</strong>: for in-person signings at hospitals or facilities, I&rsquo;m taking the work to you, which takes more time than a standard scheduled signing.</p>
-      <p style="font-size:14px;color:var(--mid);line-height:1.75;margin:0">The premium reflects the real cost of dropping everything else. It is still meaningfully less than what most attorneys charge for emergency work, where hourly billing under time pressure can easily push past $7,000-$10,000 for the same documents.</p>
+      <p style="font-size:14px;color:var(--mid);line-height:1.75;margin:0">The premium reflects the real cost of dropping everything else. It&rsquo;s still a flat fee, quoted in writing before any work begins, so you know the full cost up front.</p>
     </div>
   </div>
 </section>
@@ -227,18 +228,18 @@
 
     <div class="emg-travel-grid">
       <div class="emg-travel-card">
-        <h4>&#127973; Louisville area &middot; in person</h4>
+        <h4 role="heading" aria-level="3">&#127973; Louisville area &middot; in person</h4>
         <p>Allison is available on-site at hospitals, nursing facilities, rehabilitation centers, assisted living facilities, and professional offices in the Louisville area. She travels with a mobile printer and scanner so documents can be executed on the spot. House calls are not generally available.</p>
       </div>
       <div class="emg-travel-card">
-        <h4>&#128187; Anywhere in KY, IN &amp; OH &middot; remote</h4>
+        <h4 role="heading" aria-level="3">&#128187; Anywhere in KY, IN &amp; OH &middot; remote</h4>
         <p>Clients outside the Louisville area are served by phone and video conference. Documents are delivered electronically with detailed, step-by-step signing and execution instructions, so you know exactly what to sign, who needs to witness, and what needs to be notarized. Distance hospital visits may be accommodated under limited circumstances, call to discuss.</p>
       </div>
     </div>
 
     <!-- HOMEBOUND -->
     <div style="margin-top:24px;background:#fff;border:1px solid var(--border);border-radius:var(--radius-lg);padding:24px 28px">
-      <h4 style="font-family:var(--sans);font-size:15px;font-weight:500;color:var(--dark);margin-bottom:8px">&#127968; What if I&rsquo;m homebound?</h4>
+      <h4 role="heading" aria-level="3" style="font-family:var(--sans);font-size:15px;font-weight:500;color:var(--dark);margin-bottom:8px">&#127968; What if I&rsquo;m homebound?</h4>
       <p style="font-size:14px;color:var(--mid);line-height:1.75;margin:0">If you can&rsquo;t leave home, remote estate planning is the cleanest option. Drafting and review happen by phone and video. For the signing, you have two good choices: <strong style="color:var(--dark)">remote online notarization</strong> (the notary witnesses your signing entirely over video), or <strong style="color:var(--dark)">a mobile notary visit</strong> (a notary travels to your home, typically $25-$75). House calls from Allison are not available, for safety reasons she doesn&rsquo;t do home visits, but the combination of remote planning plus a remote or mobile notary gets you a fully executed plan without ever stepping out the door.</p>
     </div>
   </div>
@@ -253,17 +254,17 @@
     <div class="emg-steps">
       <div class="emg-step">
         <div class="emg-step-num">1</div>
-        <h4>Call or submit the form below</h4>
-        <p>Tell Allison your situation and your timeline. For truly urgent situations, call directly: <a href="tel:5027541351" style="color:#E86A2C;font-weight:500">502-754-1351</a></p>
+        <h4 role="heading" aria-level="3">Call or submit the form below</h4>
+        <p>Tell Allison your situation and your timeline. For truly urgent situations, call directly: <a href="tel:5027541351" style="color:#B8460E;font-weight:500">502-754-1351</a></p>
       </div>
       <div class="emg-step">
         <div class="emg-step-num">2</div>
-        <h4>Allison confirms availability</h4>
+        <h4 role="heading" aria-level="3">Allison confirms availability</h4>
         <p>Emergency requests are handled ahead of standard intake. Allison will confirm she can meet your timeline and send the engagement letter with a secure payment link.</p>
       </div>
       <div class="emg-step">
         <div class="emg-step-num">3</div>
-        <h4>Documents delivered in 48-72 hours</h4>
+        <h4 role="heading" aria-level="3">Documents delivered in 48-72 hours</h4>
         <p>Electronic delivery with step-by-step signing and execution instructions. Louisville-area clients can schedule an in-person signing at a hospital or facility.</p>
       </div>
     </div>
@@ -279,7 +280,7 @@
     <h2 style="font-family:var(--serif);font-size:clamp(22px,3vw,30px);font-weight:500;color:var(--dark);margin-bottom:12px">Estate Planning 911 protects you right now.</h2>
     <p style="font-size:15px;color:var(--mid);line-height:1.85;margin-bottom:16px">When the pressure is off (after your surgery, after your trip, after the dust settles) a comprehensive estate plan builds on the foundation your 911 documents created. Your will becomes a pour-over will. Your trust gets properly funded. Your beneficiary designations get coordinated with your plan.</p>
     <p style="font-size:15px;color:var(--mid);line-height:1.85;margin-bottom:20px">Right now, the only thing that matters is making sure your family is protected. We&rsquo;ll worry about the rest when you&rsquo;re ready.</p>
-    <a href="services.html" style="font-size:14px;font-weight:500;color:#E86A2C">See comprehensive planning packages &rarr;</a>
+    <a href="services.html" style="font-size:14px;font-weight:500;color:#B8460E">See comprehensive planning packages &rarr;</a>
   </div>
 </section>
 
@@ -289,31 +290,31 @@
     <div class="emg-form">
       <span class="emg-eyebrow">Get started now</span>
       <h2 style="font-family:var(--serif);font-size:clamp(22px,3vw,30px);font-weight:500;color:var(--dark);margin-bottom:8px">Emergency planning intake form</h2>
-      <p style="font-size:14px;color:var(--mid);line-height:1.7;margin-bottom:24px">Short form, 6 fields. Emergency requests are handled ahead of standard intake. For urgent situations, call <a href="tel:5027541351" style="color:#E86A2C;font-weight:500">502-754-1351</a> directly.</p>
+      <p style="font-size:14px;color:var(--mid);line-height:1.7;margin-bottom:24px">Short form, 6 fields. Emergency requests are handled ahead of standard intake. For urgent situations, call <a href="tel:5027541351" style="color:#B8460E;font-weight:500">502-754-1351</a> directly.</p>
 
       <form id="emergencyForm" class="contact-form">
         <div class="form-row">
           <div class="form-group">
-            <label for="firstName">First name <span style="color:#E86A2C">*</span></label>
-            <input type="text" id="firstName" name="firstName" required>
+            <label for="firstName">First name <span style="color:#B8460E"><span aria-hidden="true">*</span><span class="sr-only"> (required)</span></span></label>
+            <input type="text" id="firstName" autocomplete="given-name" name="firstName" required>
           </div>
           <div class="form-group">
-            <label for="lastName">Last name <span style="color:#E86A2C">*</span></label>
-            <input type="text" id="lastName" name="lastName" required>
+            <label for="lastName">Last name <span style="color:#B8460E"><span aria-hidden="true">*</span><span class="sr-only"> (required)</span></span></label>
+            <input type="text" id="lastName" autocomplete="family-name" name="lastName" required>
           </div>
         </div>
         <div class="form-group">
-          <label for="email">Email address <span style="color:#E86A2C">*</span></label>
-          <input type="email" id="email" name="email" required>
+          <label for="email">Email address <span style="color:#B8460E"><span aria-hidden="true">*</span><span class="sr-only"> (required)</span></span></label>
+          <input type="email" id="email" autocomplete="email" name="email" required>
         </div>
         <div class="form-group">
-          <label for="phone">Phone <span style="color:#E86A2C">*</span></label>
-          <input type="tel" id="phone" name="phone" required>
+          <label for="phone">Phone <span style="color:#B8460E"><span aria-hidden="true">*</span><span class="sr-only"> (required)</span></span></label>
+          <input type="tel" id="phone" autocomplete="tel" name="phone" required>
         </div>
         <div class="form-group">
-          <label for="state">State <span style="color:#E86A2C">*</span></label>
+          <label for="state">State <span style="color:#B8460E"><span aria-hidden="true">*</span><span class="sr-only"> (required)</span></span></label>
           <select id="state" name="state" required>
-            <option value="" disabled selected></option>
+            <option value="" disabled selected>Choose a state</option>
             <option value="Kentucky">Kentucky</option>
             <option value="Indiana">Indiana</option>
             <option value="Ohio">Ohio</option>
@@ -321,16 +322,16 @@
           </select>
         </div>
         <div class="form-group">
-          <label for="situation">Describe your situation and timing <span style="color:#E86A2C">*</span></label>
+          <label for="situation">Describe your situation and timing <span style="color:#B8460E"><span aria-hidden="true">*</span><span class="sr-only"> (required)</span></span></label>
           <textarea id="situation" name="situation" rows="4" placeholder="e.g. surgery date, travel date, health situation, family emergency" required></textarea>
         </div>
-        <button type="submit" class="btn btn-rose form-submit" style="background:#E86A2C;border-color:#E86A2C;width:100%">Request Emergency Planning</button>
+        <button type="submit" class="btn btn-rose form-submit" style="background:#B8460E;border-color:#B8460E;width:100%">Request Emergency Planning</button>
       </form>
 
       <div id="emergencySuccess" style="display:none;text-align:center;padding:40px 0">
         <p style="font-size:28px;margin-bottom:12px">&#9989;</p>
         <h3 style="font-family:var(--serif);font-size:22px;font-weight:500;color:var(--dark);margin-bottom:8px">Thank you. We&rsquo;ll be in touch as soon as possible.</h3>
-        <p style="font-size:14px;color:var(--mid);line-height:1.7">Emergency requests are handled ahead of standard intake. If you have an urgent deadline, call <strong><a href="tel:5027541351" style="color:#E86A2C">502-754-1351</a></strong> directly.</p>
+        <p style="font-size:14px;color:var(--mid);line-height:1.7">Emergency requests are handled ahead of standard intake. If you have an urgent deadline, call <strong><a href="tel:5027541351" style="color:#B8460E">502-754-1351</a></strong> directly.</p>
       </div>
 
       <p style="font-size:10px;color:var(--light);line-height:1.6;margin-top:16px;font-style:italic"><strong style="color:var(--light)">Please note:</strong> Submitting this form does not create an attorney-client relationship. Do not include highly confidential information. An attorney-client relationship is only established upon execution of a signed engagement letter.</p>
@@ -338,6 +339,7 @@
   </div>
 </section>
 
+</main>
 <div id="footer-placeholder"></div>
 <script src="js/components.js"></script>
 <script>

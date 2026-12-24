@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Probate Cost Calculator | KY, IN &amp; OH | Cooper Law</title>
-<meta name="description" content="Free probate cost calculator for Kentucky, Indiana, and Ohio. Enter your estate value and see estimated probate fees, timeline, and what a trust would prevent.">
+<meta name="description" content="Free probate cost calculator for Kentucky, Indiana, and Ohio. See what state law lets an executor be paid, how long to plan for, and what a trust can help avoid.">
 <link rel="canonical" href="https://cooperestateplanning.com/probate-cost-calculator.html">
 <meta property="og:title" content="Probate Cost Calculator | Kentucky, Indiana &amp; Ohio | Cooper Law">
 <meta property="og:description" content="Free probate cost calculator. Enter your estate value and see estimated probate fees and timeline for Kentucky, Indiana, or Ohio.">
@@ -37,7 +37,7 @@
 <style>
 .calc-hero { padding: 56px 0 32px; background: var(--warm-white); border-bottom: 1px solid var(--border-light); }
 .calc-hero .container { text-align: center; max-width: 720px; }
-.calc-eyebrow { font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--rose); margin-bottom: 12px; display: block; }
+.calc-eyebrow { font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--rose-text); margin-bottom: 12px; display: block; }
 .calc-title { font-family: var(--serif); font-size: clamp(28px, 4.5vw, 42px); font-weight: 500; color: var(--dark); line-height: 1.2; margin-bottom: 12px; }
 .calc-sub { font-size: 16px; color: var(--mid); line-height: 1.7; margin: 0 auto 16px; max-width: 560px; }
 
@@ -51,18 +51,18 @@
 .calc-label { display: block; font-size: 13px; font-weight: 500; color: var(--dark); margin-bottom: 8px; }
 .calc-input-wrap { position: relative; }
 .calc-input-prefix { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--mid); font-size: 16px; font-weight: 500; pointer-events: none; }
-.calc-input { width: 100%; padding: 14px 16px 14px 32px; font-size: 18px; font-family: var(--sans); color: var(--dark); background: #fff; border: 1.5px solid var(--border); border-radius: var(--radius); outline: none; box-sizing: border-box; -webkit-appearance: none; appearance: none; }
+.calc-input { width: 100%; padding: 14px 16px 14px 32px; font-size: 18px; font-family: var(--sans); color: var(--dark); background: #fff; border: 1.5px solid var(--field-border); border-radius: var(--radius); outline: none; box-sizing: border-box; -webkit-appearance: none; appearance: none; }
 .calc-input:focus { border-color: var(--rose); box-shadow: 0 0 0 3px rgba(192,96,112,0.12); }
 
-.calc-slider { width: 100%; margin: 8px 0 0; -webkit-appearance: none; appearance: none; height: 6px; background: var(--rose-light); border-radius: 3px; outline: none; }
-.calc-slider::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 22px; height: 22px; background: var(--rose); border-radius: 50%; cursor: pointer; border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,0.2); }
-.calc-slider::-moz-range-thumb { width: 22px; height: 22px; background: var(--rose); border-radius: 50%; cursor: pointer; border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,0.2); }
+.calc-slider { width: 100%; margin: 8px 0 0; -webkit-appearance: none; appearance: none; height: 6px; background: var(--field-border); border-radius: 3px; }
+.calc-slider::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 22px; height: 22px; background: var(--rose-text); border-radius: 50%; cursor: pointer; border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,0.2); }
+.calc-slider::-moz-range-thumb { width: 22px; height: 22px; background: var(--rose-text); border-radius: 50%; cursor: pointer; border: 2px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,0.2); }
 .calc-slider-labels { display: flex; justify-content: space-between; font-size: 11px; color: var(--light); margin-top: 4px; }
 
 .calc-state-group { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-.calc-state-btn { padding: 10px; font-size: 14px; font-weight: 500; font-family: var(--sans); color: var(--mid); background: #fff; border: 1.5px solid var(--border); border-radius: var(--radius); cursor: pointer; transition: all 0.2s; }
+.calc-state-btn { padding: 10px; font-size: 14px; font-weight: 500; font-family: var(--sans); color: var(--mid); background: #fff; border: 1.5px solid var(--field-border); border-radius: var(--radius); cursor: pointer; transition: all 0.2s; }
 .calc-state-btn:hover { border-color: var(--rose); }
-.calc-state-btn.active { background: var(--rose); border-color: var(--rose); color: #fff; }
+.calc-state-btn.active { background: var(--rose-text); border-color: var(--rose); color: #fff; }
 
 .calc-results { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 32px; }
 .calc-results-label { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--mid); margin-bottom: 8px; }
@@ -70,7 +70,7 @@
 
 .result-card { padding: 20px 0; border-top: 1px solid var(--border-light); }
 .result-card:first-of-type { padding-top: 0; border-top: 0; }
-.result-card-label { font-size: 11px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--rose); margin-bottom: 6px; }
+.result-card-label { font-size: 11px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--rose-text); margin-bottom: 6px; }
 .result-value { font-family: var(--serif); font-size: 32px; font-weight: 500; color: var(--dark); line-height: 1.1; margin-bottom: 4px; }
 .result-detail { font-size: 13px; color: var(--mid); line-height: 1.6; }
 
@@ -95,7 +95,7 @@
 <style>
 .breadcrumbs { max-width: var(--max-w); margin: 0 auto; padding: 14px 40px 0; font-size: 12px; color: var(--light); }
 .breadcrumbs a { color: var(--mid); text-decoration: none; }
-.breadcrumbs a:hover { color: var(--rose); }
+.breadcrumbs a:hover { color: var(--rose-text); }
 .breadcrumbs .sep { margin: 0 8px; color: var(--border); }
 .breadcrumbs .current { color: var(--dark); }
 @media (max-width: 768px) { .breadcrumbs { padding: 12px 20px 0; font-size: 11px; } }
@@ -124,14 +124,15 @@
 <body>
 
 <div id="nav-placeholder"></div>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span class="current">Probate Cost Calculator | Kentucky, Indiana &amp; Ohio</span></nav>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep" aria-hidden="true">/</span><span class="current">Probate Cost Calculator | Kentucky, Indiana &amp; Ohio</span></nav>
+<main id="main-content" tabindex="-1">
 
 <!-- HERO -->
 <div class="calc-hero">
   <div class="container">
     <span class="calc-eyebrow">Free Tool</span>
-    <h1 class="calc-title">What would probate actually cost your family?</h1>
-    <p class="calc-sub">Enter your estate value and your state. See what probate would cost, how long it would take, and what a trust-based plan would prevent.</p>
+    <h1 class="calc-title">What could probate cost your family?</h1>
+    <p class="calc-sub">No one can give you an exact number ahead of time. But state law does set some of it. Enter your estate and your state to see the part you can count on.</p>
   </div>
 </div>
 
@@ -140,16 +141,16 @@
 
   <!-- INPUTS -->
   <div class="calc-inputs">
-    <h3>Your estate</h3>
-    <p class="sub">Approximate gross estate value (everything you own: home, retirement, savings, investments, etc.)</p>
+    <h3 role="heading" aria-level="2">Your estate</h3>
+    <p class="sub">Count what&rsquo;s in your name alone. Leave out anything with a beneficiary or a joint owner, since those usually skip probate.</p>
 
     <div class="calc-field">
-      <label class="calc-label" for="estateValue">Estate value</label>
+      <label class="calc-label" for="estateValue">Total value, including real estate</label>
       <div class="calc-input-wrap">
-        <span class="calc-input-prefix">$</span>
+        <span class="calc-input-prefix" aria-hidden="true">$</span>
         <input type="text" id="estateValue" class="calc-input" value="500,000" inputmode="numeric">
       </div>
-      <input type="range" id="estateSlider" class="calc-slider" min="50000" max="5000000" step="25000" value="500000">
+      <input type="range" id="estateSlider" class="calc-slider" aria-label="Total value slider" min="50000" max="5000000" step="25000" value="500000">
       <div class="calc-slider-labels">
         <span>$50K</span>
         <span>$5M</span>
@@ -157,44 +158,57 @@
     </div>
 
     <div class="calc-field">
-      <label class="calc-label">State</label>
-      <div class="calc-state-group">
-        <button type="button" class="calc-state-btn active" data-state="KY">Kentucky</button>
-        <button type="button" class="calc-state-btn" data-state="IN">Indiana</button>
-        <button type="button" class="calc-state-btn" data-state="OH">Ohio</button>
+      <label class="calc-label" for="realValue">How much of that is real estate?</label>
+      <div class="calc-input-wrap">
+        <span class="calc-input-prefix" aria-hidden="true">$</span>
+        <input type="text" id="realValue" class="calc-input" value="250,000" inputmode="numeric">
       </div>
     </div>
 
-    <p style="font-size:12px;color:var(--light);font-style:italic;margin:24px 0 0;line-height:1.6">These are estimates based on typical KY, IN, and OH probate fee structures. Actual costs vary based on estate complexity, attorney rates, and county procedures. Not legal advice.</p>
+    <div class="calc-field">
+      <span class="calc-label" id="stateLabel">State</span>
+      <div class="calc-state-group" role="group" aria-labelledby="stateLabel">
+        <button type="button" class="calc-state-btn active" aria-pressed="true" data-state="KY">Kentucky</button>
+        <button type="button" class="calc-state-btn" aria-pressed="false" data-state="IN">Indiana</button>
+        <button type="button" class="calc-state-btn" aria-pressed="false" data-state="OH">Ohio</button>
+      </div>
+    </div>
+
+    <p style="font-size:12px;color:var(--light);font-style:italic;margin:24px 0 0;line-height:1.6">This shows standard executor pay only, assuming the real estate isn&rsquo;t sold. A will can set a different amount, a court can allow more for extra work, and many family members choose to take nothing. Not legal advice.</p>
   </div>
 
   <!-- RESULTS -->
-  <div class="calc-results">
+  <div class="calc-results" aria-live="polite">
     <p class="calc-results-label">If your estate goes through probate</p>
-    <h3 id="resultStateName">In Kentucky&hellip;</h3>
+    <h3 role="heading" aria-level="2" id="resultStateName">In Kentucky&hellip;</h3>
 
     <div class="result-card">
-      <div class="result-card-label">Estimated probate cost</div>
-      <div class="result-value" id="costRange">$10,000-$20,000</div>
-      <div class="result-detail" id="costDetail">Court fees, executor fees, and attorney fees paid from the estate before your family receives anything.</div>
+      <div class="result-card-label">Executor pay</div>
+      <div class="result-value" id="costRange">Up to $12,500</div>
+      <div class="result-detail" id="costDetail">Kentucky law allows an executor up to 5% of the estate, not counting real estate, plus 5% of income the estate earns. (KRS 395.150)</div>
     </div>
 
     <div class="result-card">
-      <div class="result-card-label">Estimated timeline</div>
-      <div class="result-value" id="timelineRange">6-18 months</div>
-      <div class="result-detail">Assets are typically frozen during probate. Your family waits to receive their inheritance.</div>
+      <div class="result-card-label">Attorney fees and court costs</div>
+      <div class="result-value" style="font-size:22px">Extra</div>
+      <div class="result-detail">These depend on your county, your attorney, and how smoothly things go. Ask for them in writing before you hire anyone.</div>
+    </div>
+
+    <div class="result-card">
+      <div class="result-card-label">Time</div>
+      <div class="result-value" style="font-size:22px" id="timelineRange">Plan on 6 months or more</div>
+      <div class="result-detail" id="timeDetail"></div>
     </div>
 
     <div class="result-card">
       <div class="result-card-label">Privacy</div>
-      <div class="result-value" style="font-size:22px">Public record</div>
-      <div class="result-detail">What you owned, what you owed, who got what, all searchable. A trust keeps this private.</div>
+      <div class="result-value" style="font-size:22px">Your will becomes public</div>
+      <div class="result-detail" id="privacyDetail"></div>
     </div>
 
     <div class="savings-box">
-      <div class="savings-label">What a trust-based plan would prevent</div>
-      <div class="savings-value" id="savingsValue">$10,000-$20,000</div>
-      <p>A Family Protection Plan at Cooper Law is a <strong>flat fee, quoted at your consultation</strong>, and a fraction of these numbers. Even at the lowest probate estimate, the math usually favors the trust significantly.</p>
+      <div class="savings-label">What a trust can do</div>
+      <p>Assets held in a properly funded trust can skip probate, so your family can skip most of this. A Family Protection Plan at Cooper Law is a <strong>flat fee, quoted before you commit</strong>, so you can compare for yourself.</p>
     </div>
   </div>
 
@@ -210,8 +224,9 @@
   </div>
 </div>
 
-<p class="calc-disclaimer">This calculator provides general estimates only. Actual probate costs depend on factors specific to your estate, including real estate, business interests, debts, will challenges, multi-state property, and county-specific procedures. Estimates assume an uncontested probate with typical complexity. Not legal or financial advice. For a tailored assessment, request a consultation.</p>
+<p class="calc-disclaimer">This tool applies the standard executor pay rules in KRS 395.150 and Ohio Revised Code 2113.35 to the numbers you enter. It isn&rsquo;t an estimate of your total probate cost. Smaller estates may qualify for a simpler process. Not legal or financial advice. For a tailored assessment, request a consultation.</p>
 
+</main>
 <div id="footer-placeholder"></div>
 <script src="js/components.js"></script>
 <script>
@@ -220,70 +235,67 @@
   const estateSlider = document.getElementById('estateSlider');
   const stateButtons = document.querySelectorAll('.calc-state-btn');
 
-  const resultStateName = document.getElementById('resultStateName');
-  const costRange = document.getElementById('costRange');
-  const costDetail = document.getElementById('costDetail');
-  const timelineRange = document.getElementById('timelineRange');
-  const savingsValue = document.getElementById('savingsValue');
+  const realInput = document.getElementById('realValue');
+  const $ = function(id) { return document.getElementById(id); };
 
-  // State-specific probate cost structures (rough estimates)
+  // Standard executor pay set by state law. Check these if the law changes.
+  // Kentucky: KRS 395.150. Ohio: R.C. 2113.35 (4% / 3% / 2%, plus 1% of unsold real estate).
+  // Indiana: Ind. Code 29-1-10-13 (whatever the court finds just and reasonable).
   const STATES = {
     KY: {
       name: 'Kentucky',
-      lowPct: 0.02,   // 2%
-      highPct: 0.04,  // 4%
-      flatMin: 1500,  // minimum baseline
-      timeline: '6-18 months',
-      detail: 'Court fees, executor fees, and attorney fees: all paid from the estate before your family receives anything. Kentucky probate ranges roughly 2-4% of the gross estate.'
+      pay: function(personal) { return 'Up to ' + money(personal * 0.05); },
+      detail: 'Kentucky law allows an executor up to 5% of the estate, not counting real estate, plus 5% of income the estate earns. (KRS 395.150)',
+      time: 'Creditors generally have six months after the executor is appointed to come forward, so a full probate usually stays open at least that long.',
+      privacy: 'Kentucky now seals some of the financial filings, but not the will, and your heirs can still see what is sealed.'
     },
     IN: {
       name: 'Indiana',
-      lowPct: 0.02,
-      highPct: 0.045,
-      flatMin: 1800,
-      timeline: '6-24 months',
-      detail: 'Court fees, executor fees, and attorney fees. Indiana probate ranges roughly 2-4.5% of the gross estate. Supervised vs. unsupervised probate affects the total.'
+      pay: function() { return 'The court decides'; },
+      detail: 'Indiana has no set percentage. Unless the will sets the amount, the court allows what it finds just and reasonable. (Ind. Code 29-1-10-13)',
+      time: 'Creditors generally have three months after notice is published. Taxes, a house sale, or a disagreement can stretch things well beyond that.',
+      privacy: 'Probate is a court case, and anyone can read a will once it is filed.'
     },
     OH: {
       name: 'Ohio',
-      lowPct: 0.02,
-      highPct: 0.04,
-      flatMin: 1500,
-      timeline: '6-18 months',
-      detail: 'Court fees, executor fees, and attorney fees. Ohio probate ranges roughly 2-4% of the gross estate. Release from administration may apply to smaller estates.'
+      pay: function(personal, real) {
+        const tiers = Math.min(personal, 100000) * 0.04
+          + Math.min(Math.max(personal - 100000, 0), 300000) * 0.03
+          + Math.max(personal - 400000, 0) * 0.02;
+        return 'About ' + money(tiers + real * 0.01);
+      },
+      detail: 'Ohio law sets executor pay on a scale: 4% of the first $100,000, 3% of the next $300,000, and 2% above that, plus 1% of real estate that is not sold. (R.C. 2113.35)',
+      time: 'Creditors generally have six months after the death to come forward, so a full probate usually stays open at least that long.',
+      privacy: 'Probate is a court case, and anyone can read a will once it is filed.'
     }
   };
 
   let currentState = 'KY';
 
-  function formatMoney(n) {
-    if (n >= 1000000) return '$' + (n / 1000000).toFixed(n % 1000000 === 0 ? 0: 1) + 'M';
-    if (n >= 1000) return '$' + Math.round(n / 1000).toLocaleString() + 'K';
-    return '$' + Math.round(n).toLocaleString();
-  }
-
-  function formatMoneyFull(n) {
-    return '$' + Math.round(n).toLocaleString();
-  }
+  function money(n) { return '$' + Math.round(n).toLocaleString('en-US'); }
 
   function parseEstate(str) {
     const cleaned = String(str).replace(/[^0-9]/g, '');
-    return cleaned ? parseInt(cleaned, 10): 0;
+    return cleaned ? parseInt(cleaned, 10) : 0;
   }
 
   function update() {
-    const estate = parseEstate(estateInput.value);
+    const total = parseEstate(estateInput.value);
+    const real = Math.min(parseEstate(realInput.value), total);
     const s = STATES[currentState];
-
-    const low = Math.max(s.flatMin, estate * s.lowPct);
-    const high = Math.max(s.flatMin * 1.5, estate * s.highPct);
-
-    resultStateName.innerHTML = 'In ' + s.name + '…';
-    costRange.textContent = formatMoneyFull(low) + '-' + formatMoneyFull(high);
-    costDetail.textContent = s.detail;
-    timelineRange.innerHTML = s.timeline;
-    savingsValue.textContent = formatMoneyFull(low) + '-' + formatMoneyFull(high);
+    $('resultStateName').textContent = 'In ' + s.name + '\u2026';
+    $('costRange').textContent = s.pay(total - real, real);
+    $('costDetail').textContent = s.detail;
+    $('timeDetail').textContent = s.time;
+    $('timelineRange').textContent = currentState === 'IN' ? 'Plan on several months' : 'Plan on 6 months or more';
+    $('privacyDetail').textContent = s.privacy;
   }
+
+  realInput.addEventListener('input', function() {
+    const val = parseEstate(realInput.value);
+    realInput.value = val > 0 ? val.toLocaleString('en-US') : '';
+    update();
+  });
 
   // Sync slider <-> input
   estateInput.addEventListener('input', function() {
@@ -306,8 +318,9 @@
 
   stateButtons.forEach(function(btn) {
     btn.addEventListener('click', function() {
-      stateButtons.forEach(b => b.classList.remove('active'));
+      stateButtons.forEach(function(b) { b.classList.remove('active'); b.setAttribute('aria-pressed', 'false'); });
       btn.classList.add('active');
+      btn.setAttribute('aria-pressed', 'true');
       currentState = btn.getAttribute('data-state');
       update();
     });

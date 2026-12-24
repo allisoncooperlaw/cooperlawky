@@ -21,7 +21,7 @@
 <link rel="stylesheet" href="../css/style.css">
 <style>
 .post-hero { padding: 52px 0 40px; background: var(--warm-white); border-bottom: 1px solid var(--border-light); }
-.post-tag { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rose); margin-bottom: 12px; display: block; }
+.post-tag { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rose-text); margin-bottom: 12px; display: block; }
 .post-title { font-family: var(--serif); font-size: clamp(26px, 4vw, 42px); font-weight: 500; line-height: 1.25; margin-bottom: 12px; color: var(--dark); max-width: 720px; }
 .post-subtitle { font-size: 16px; color: var(--mid); line-height: 1.7; max-width: 640px; margin-bottom: 20px; }
 .post-meta { font-size: 12px; color: var(--light); display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
@@ -49,14 +49,14 @@
 .related-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 20px; max-width: 720px; margin-left: auto; margin-right: auto; }
 .related-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 18px; text-decoration: none; display: block; }
 .related-card:hover { box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
-.related-card .tag { font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--rose); margin-bottom: 6px; display: block; }
+.related-card .tag { font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--rose-text); margin-bottom: 6px; display: block; }
 .related-card h4 { font-family: var(--serif); font-size: 16px; font-weight: 500; color: var(--dark); line-height: 1.35; }
 .decision-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 22px 26px; margin: 16px 0; }
 .decision-card h3 { margin-top: 0; }
-.decision-card .recommendation { font-size: 13px; color: var(--rose); font-weight: 500; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 6px; }
+.decision-card .recommendation { font-size: 13px; color: var(--rose-text); font-weight: 500; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 6px; }
 .breadcrumbs { max-width: var(--max-w); margin: 0 auto; padding: 14px 40px 0; font-size: 12px; color: var(--light); }
 .breadcrumbs a { color: var(--mid); text-decoration: none; }
-.breadcrumbs a:hover { color: var(--rose); }
+.breadcrumbs a:hover { color: var(--rose-text); }
 .breadcrumbs .sep { margin: 0 8px; color: var(--border); }
 .breadcrumbs .current { color: var(--dark); }
 @media (max-width: 768px) { .breadcrumbs { padding: 12px 20px 0; font-size: 11px; } }
@@ -65,7 +65,8 @@
 <body>
 
 <div id="nav-placeholder"></div>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep">/</span><a href="../blog.html">Resources</a><span class="sep">/</span><span class="current">How to Choose the Right Level of Estate Planning Help</span></nav>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">/</span><a href="../blog.html">Resources</a><span class="sep" aria-hidden="true">/</span><span class="current">How to Choose the Right Level of Estate Planning Help</span></nav>
+<main id="main-content" tabindex="-1">
 
 <div class="post-hero">
   <div class="container" style="max-width:760px">
@@ -141,17 +142,17 @@
   <p>If you die without estate planning in place, or with a plan that didn&rsquo;t work the way you thought it did:</p>
 
   <ul>
-    <li><strong>Probate fees of 2-4% of the gross estate</strong>, on a $500,000 estate, that&rsquo;s $10,000-$20,000 in court fees, executor fees, and attorney fees, all paid out of the estate before your beneficiaries receive a thing.</li>
-    <li><strong>6 months to 2+ years of delay</strong> while the court process runs, assets are typically frozen the whole time.</li>
-    <li><strong>Public record</strong>, everything that goes through probate becomes searchable by anyone.</li>
+    <li><strong>Probate costs.</strong> Court costs, attorney fees, and executor pay all come out of the estate. In Kentucky, an executor can be paid up to 5% of the estate, not counting real estate. Ohio uses a sliding scale, and Indiana leaves it to the court.</li>
+    <li><strong>Delay.</strong> A full probate often takes six months or more, and some take well over a year.</li>
+    <li><strong>Less privacy.</strong> Your will becomes public. How much of the rest anyone can see depends on your state.</li>
     <li><strong>State-default distribution</strong>: if you die without a will, your state&rsquo;s intestate succession rules apply, and they rarely match what most people would have actually chosen. Stepchildren don&rsquo;t inherit. Unmarried partners don&rsquo;t inherit. The distribution follows a formula.</li>
   </ul>
 
-  <p>An attorney-drafted plan that costs $3,000-$5,000 today can prevent a $10,000-$20,000+ probate down the road, plus the time delay, plus the public record. The math usually favors the up-front plan by a wide margin.</p>
+  <p>A plan that&rsquo;s drafted well and funded properly can spare your family most of that. When you compare prices, compare the whole cost, including the part your family would pay later.</p>
 
   <h2>If Cooper Law is the right fit</h2>
 
-  <p>I don&rsquo;t publish a price list, because estate planning genuinely isn&rsquo;t the same job twice and a list would either overcharge the simple situations or scare off the complicated ones. What I do instead: a short scoping call at no charge, and a flat fee in writing before any work begins. You&rsquo;ll know your number without committing to anything. The <a href="../services.html" style="color:var(--rose);font-weight:500">services page</a> lays out what each package includes and how fast it comes together.</p>
+  <p>I don&rsquo;t publish a price list, because estate planning genuinely isn&rsquo;t the same job twice and a list would either overcharge the simple situations or scare off the complicated ones. What I do instead: a short scoping call at no charge, and a flat fee in writing before any work begins. You&rsquo;ll know your number without committing to anything. The <a href="../services.html" style="color:var(--rose-text);font-weight:500">services page</a> lays out what each package includes and how fast it comes together.</p>
 
   <h2>If you&rsquo;re still not sure</h2>
 
@@ -196,6 +197,7 @@
   </div>
 </div>
 
+</main>
 <div id="footer-placeholder"></div>
 <script src="../js/components.js"></script>
 <script>

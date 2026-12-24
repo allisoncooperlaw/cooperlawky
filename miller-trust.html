@@ -69,7 +69,7 @@
 /* How my service works */
 .mt-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 24px; }
 .mt-step { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 22px; }
-.mt-step-num { font-family: var(--serif); font-size: 26px; font-weight: 500; color: var(--rose); margin-bottom: 8px; }
+.mt-step-num { font-family: var(--serif); font-size: 26px; font-weight: 500; color: var(--rose-text); margin-bottom: 8px; }
 .mt-step h4 { font-family: var(--sans); font-size: 14px; font-weight: 600; color: var(--dark); margin-bottom: 6px; }
 .mt-step p { font-size: 13px; color: var(--mid); line-height: 1.65; }
 .mt-service-pills { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 22px; }
@@ -88,7 +88,7 @@
 .mt-faq details { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 12px; padding: 4px 4px; }
 .mt-faq summary { font-family: var(--sans); font-size: 15px; font-weight: 600; color: var(--dark); cursor: pointer; padding: 16px 48px 16px 20px; list-style: none; position: relative; }
 .mt-faq summary::-webkit-details-marker { display: none; }
-.mt-faq summary::after { content: "+"; position: absolute; right: 20px; top: 14px; font-size: 20px; color: var(--rose); font-weight: 400; }
+.mt-faq summary::after { content: "+"; position: absolute; right: 20px; top: 14px; font-size: 20px; color: var(--rose-text); font-weight: 400; }
 .mt-faq details[open] summary::after { content: "\2013"; }
 .mt-faq details p { font-size: 14px; color: var(--mid); line-height: 1.75; padding: 0 20px 18px; margin: 0; }
 
@@ -97,7 +97,7 @@
 /* Breadcrumbs */
 .breadcrumbs { max-width: var(--max-w); margin: 0 auto; padding: 14px 40px 0; font-size: 12px; color: var(--light); }
 .breadcrumbs a { color: var(--mid); text-decoration: none; }
-.breadcrumbs a:hover { color: var(--rose); }
+.breadcrumbs a:hover { color: var(--rose-text); }
 .breadcrumbs .sep { margin: 0 8px; color: var(--border); }
 .breadcrumbs .current { color: var(--dark); }
 
@@ -248,7 +248,7 @@
       "name": "Does the trust have to be done by the end of the month?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "It might. Coverage can depend on the month the trust is signed and the account is funded. Ask your Medicaid adviser or caseworker for your exact deadline, and include it in your first email to me."
+        "text": "It might. Coverage can depend on the month the trust is signed and the account is funded. Ask your Medicaid adviser or caseworker for your exact deadline, and include it on the form."
       }
     },
     {
@@ -306,7 +306,8 @@
 <body>
 
 <div id="nav-placeholder"></div>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span class="current">Miller Trust (Qualified Income Trust)</span></nav>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep" aria-hidden="true">/</span><span class="current">Miller Trust (Qualified Income Trust)</span></nav>
+<main id="main-content" tabindex="-1">
 
 <!-- HERO -->
 <div class="mt-hero">
@@ -316,9 +317,10 @@
     <p class="mt-sub">A Miller Trust is a tool that lets someone whose income is over the Medicaid limit still qualify for long-term-care Medicaid, so a parent or spouse can get the care they need without the whole family scrambling.</p>
     <p class="mt-sub" style="font-size:15px;background:#fff;border-left:4px solid var(--rose);border-radius:6px;padding:14px 18px;max-width:660px"><strong>My role is simple: I draft the trust document, nothing else.</strong> I don&rsquo;t do Medicaid planning, eligibility, the application, or the funding. That work stays with your Medicaid planner or adviser, and I&rsquo;m glad to point you to trusted partners who handle it.</p>
     <div class="mt-hero-ctas">
-      <a href="mailto:millertrust@cooperlawky.com?subject=Miller%20Trust%20%E2%80%94%20Get%20Started" class="btn btn-rose">Get your Miller Trust</a>
-      <a href="https://forms.office.com/Pages/ResponsePage.aspx?id=aqzFmka7cE-8P9yT98n5C_Uer7_CHshOv9oS5CjKtBhUMjJMU0YxUTNEMzJHOU0zVFRWUjg2WlpFUC4u" target="_blank" rel="noopener" class="btn btn-outline">Refer a client / partner with us</a>
+      <a href="https://acooperlaw.cliogrow.com/intake/0c24e7624605dae910f53e629b922774" target="_blank" rel="noopener" class="btn btn-rose">Get your Miller Trust</a>
+      <a href="https://forms.office.com/Pages/ResponsePage.aspx?id=aqzFmka7cE-8P9yT98n5C_Uer7_CHshOv9oS5CjKtBhUMjJMU0YxUTNEMzJHOU0zVFRWUjg2WlpFUC4u" target="_blank" rel="noopener" class="btn btn-outline">Refer a client</a>
     </div>
+    <p style="font-size:14px;color:var(--mid);margin:14px 0 0">About 5 minutes, and you can leave blanks. Rather talk first? Call <a href="tel:5027541351" style="color:var(--rose-dark);font-weight:500">502-754-1351</a> or <a href="mailto:millertrust@cooperlawky.com?subject=Miller%20Trust" style="color:var(--rose-dark);font-weight:500">email me</a>.</p>
   </div>
 </div>
 
@@ -330,15 +332,15 @@
     <p class="mt-lead">The basics are the same, but each state handles these trusts a little differently.</p>
     <div class="mt-facts">
       <a href="miller-trust-kentucky.html" class="mt-fact" style="text-decoration:none;display:block">
-        <h4>Kentucky</h4>
+        <h4 role="heading" aria-level="3">Kentucky</h4>
         <p style="margin:0">What Kentucky looks for, and what to do next. <span style="color:var(--rose-dark);font-weight:500">See Kentucky &rarr;</span></p>
       </a>
       <a href="miller-trust-indiana.html" class="mt-fact" style="text-decoration:none;display:block">
-        <h4>Indiana</h4>
+        <h4 role="heading" aria-level="3">Indiana</h4>
         <p style="margin:0">What Indiana looks for, and what to do next. <span style="color:var(--rose-dark);font-weight:500">See Indiana &rarr;</span></p>
       </a>
       <a href="miller-trust-ohio.html" class="mt-fact" style="text-decoration:none;display:block">
-        <h4>Ohio</h4>
+        <h4 role="heading" aria-level="3">Ohio</h4>
         <p style="margin:0">What Ohio looks for, and what to do next. <span style="color:var(--rose-dark);font-weight:500">See Ohio &rarr;</span></p>
       </a>
     </div>
@@ -384,7 +386,7 @@
 
     <div class="mt-twocol">
       <div class="mt-col">
-        <h4>What it does</h4>
+        <h4 role="heading" aria-level="3">What it does</h4>
         <ul class="mt-list yes">
           <li>Redirects the income <em>over</em> the cap into an irrevocable trust so it no longer counts against Medicaid eligibility</li>
           <li>Is funded monthly, the excess income is deposited each month</li>
@@ -393,7 +395,7 @@
         </ul>
       </div>
       <div class="mt-col">
-        <h4>What it does <u>not</u> do</h4>
+        <h4 role="heading" aria-level="3">What it does <u>not</u> do</h4>
         <ul class="mt-list no">
           <li>Does <strong>not</strong> protect your assets</li>
           <li>Does <strong>not</strong> avoid or lower the asset / resource limit</li>
@@ -424,7 +426,7 @@
     <p class="mt-lead">Many families have a power of attorney and reasonably assume it covers this. Often it doesn&rsquo;t, and no one did anything wrong. It was simply written for a different day. A few minutes with the document now can save you days later.</p>
     <div class="mt-twocol">
       <div class="mt-col">
-        <h4>What to look for</h4>
+        <h4 role="heading" aria-level="3">What to look for</h4>
         <ul class="mt-list yes">
           <li>Every page is there, including the signature and notary pages</li>
           <li>It names the person who plans to sign, and it&rsquo;s in effect now</li>
@@ -433,7 +435,7 @@
         </ul>
       </div>
       <div class="mt-col">
-        <h4>What may not be enough on its own</h4>
+        <h4 role="heading" aria-level="3">What may not be enough on its own</h4>
         <ul class="mt-list no">
           <li>&ldquo;My agent can do everything I could do myself&rdquo;</li>
           <li>General power over banking or property</li>
@@ -452,18 +454,18 @@
     <h2 class="mt-h2">Three things to know about how it&rsquo;s built.</h2>
     <div class="mt-facts">
       <div class="mt-fact">
-        <span class="mt-fact-icon">&#128274;</span>
-        <h4>It&rsquo;s irrevocable</h4>
+        <span class="mt-fact-icon" aria-hidden="true">&#128274;</span>
+        <h4 role="heading" aria-level="3">It&rsquo;s irrevocable</h4>
         <p>A Miller Trust is irrevocable by design. That permanence is part of what makes the income &ldquo;not count&rdquo; for Medicaid. It&rsquo;s built for one specific job.</p>
       </div>
       <div class="mt-fact">
-        <span class="mt-fact-icon">&#127974;</span>
-        <h4>The state is repaid at death</h4>
+        <span class="mt-fact-icon" aria-hidden="true">&#127974;</span>
+        <h4 role="heading" aria-level="3">The state is repaid at death</h4>
         <p>When the beneficiary passes away, the state Medicaid agency is repaid from what remains in the trust, up to the amount of benefits it paid on that person&rsquo;s behalf.</p>
       </div>
       <div class="mt-fact">
-        <span class="mt-fact-icon">&#9203;</span>
-        <h4>No 5-year lookback</h4>
+        <span class="mt-fact-icon" aria-hidden="true">&#9203;</span>
+        <h4 role="heading" aria-level="3">No 5-year lookback</h4>
         <p>Because a Miller Trust deals with <em>income</em>, not transferred assets, there&rsquo;s no five-year lookback. That&rsquo;s a key difference from asset-protection planning.</p>
       </div>
     </div>
@@ -488,22 +490,22 @@
     <div class="mt-steps">
       <div class="mt-step">
         <div class="mt-step-num">1</div>
-        <h4>Reach out</h4>
-        <p>Email <a href="mailto:millertrust@cooperlawky.com" style="color:var(--rose-dark);font-weight:500">millertrust@cooperlawky.com</a> with the situation, the state, and that income (not assets) is the barrier.</p>
+        <h4 role="heading" aria-level="3">Fill out the short form</h4>
+        <p>Use the <a href="https://acooperlaw.cliogrow.com/intake/0c24e7624605dae910f53e629b922774" target="_blank" rel="noopener" style="color:var(--rose-dark);font-weight:500">Miller Trust form</a>. It takes about 5 minutes. Share what you know, and I&rsquo;ll follow up on the rest.</p>
       </div>
       <div class="mt-step">
         <div class="mt-step-num">2</div>
-        <h4>I draft the document</h4>
+        <h4 role="heading" aria-level="3">I draft the document</h4>
         <p>I prepare an attorney-drafted Miller Trust tailored to your state, on a flat fee, typically within 24-72 hours.</p>
       </div>
       <div class="mt-step">
         <div class="mt-step-num">3</div>
-        <h4>You sign &amp; notarize</h4>
+        <h4 role="heading" aria-level="3">You sign &amp; notarize</h4>
         <p>You sign and notarize the trust following the clear instructions provided with your document.</p>
       </div>
       <div class="mt-step">
         <div class="mt-step-num">4</div>
-        <h4>You fund it, with your adviser</h4>
+        <h4 role="heading" aria-level="3">You fund it, with your adviser</h4>
         <p>You work with your financial adviser to open the trust&rsquo;s bank account and get it funded, the excess income is deposited each month. The trust I draft is built to support exactly what they set up.</p>
       </div>
     </div>
@@ -543,20 +545,20 @@
   <div class="container">
     <span class="mt-eyebrow">Get started</span>
     <h2 class="mt-h2">You don&rsquo;t do this for you. You do it for the people you love.</h2>
-    <p class="mt-lead">Whether you&rsquo;re a family trying to get a loved one qualified, or a professional helping a client across the finish line, the next step is the same email.</p>
+    <p class="mt-lead">Whether you&rsquo;re a family trying to get a loved one qualified, or a professional helping a client across the finish line, the next step is one short form.</p>
 
     <div class="mt-cta-grid">
       <div class="mt-cta-card mt-cta-fam">
         <h3>For individuals &amp; families</h3>
         <p>Someone you love needs long-term care, and income is the thing standing in the way. I&rsquo;ll prepare the trust <strong>document</strong> quickly, so your Medicaid planner or adviser can keep the application moving. I draft the document; I don&rsquo;t handle the application or funding.</p>
-        <a href="mailto:millertrust@cooperlawky.com?subject=Miller%20Trust%20%E2%80%94%20Get%20Started" class="btn btn-rose">Get your Miller Trust</a>
-        <p style="font-size:12px;color:var(--light);margin:12px 0 0">Prefer to submit online? Use the <a href="contact.html" style="color:var(--rose-dark);font-weight:500">secure intake form</a> anytime, day or night.</p>
+        <a href="https://acooperlaw.cliogrow.com/intake/0c24e7624605dae910f53e629b922774" target="_blank" rel="noopener" class="btn btn-rose">Get your Miller Trust</a>
+        <p style="font-size:12px;color:var(--light);margin:12px 0 0">Sending the form doesn&rsquo;t make me your attorney yet. That happens when we sign an engagement letter. Please leave out Social Security numbers and bank statements.</p>
       </div>
       <div class="mt-cta-card mt-cta-ref">
         <h3>For referral partners</h3>
         <p>Financial advisers, Medicaid application companies, and nursing-home staff: when a client is over the income limit, I can turn a Miller Trust around fast so your application isn&rsquo;t held up. Let&rsquo;s build a relationship.</p>
-        <a href="https://forms.office.com/Pages/ResponsePage.aspx?id=aqzFmka7cE-8P9yT98n5C_Uer7_CHshOv9oS5CjKtBhUMjJMU0YxUTNEMzJHOU0zVFRWUjg2WlpFUC4u" target="_blank" rel="noopener" class="btn btn-outline">Refer a client / partner with us</a>
-        <p style="font-size:12px;color:var(--light);margin:12px 0 0">Secure online referral form, send a client&rsquo;s details anytime, 24/7.</p>
+        <a href="https://forms.office.com/Pages/ResponsePage.aspx?id=aqzFmka7cE-8P9yT98n5C_Uer7_CHshOv9oS5CjKtBhUMjJMU0YxUTNEMzJHOU0zVFRWUjg2WlpFUC4u" target="_blank" rel="noopener" class="btn btn-outline">Refer a client</a>
+        <p style="font-size:12px;color:var(--light);margin:12px 0 0">Work with families like this often? <a href="medicaid-advisors.html" style="color:var(--rose-dark);font-weight:500">See how I work with Medicaid advisers.</a></p>
       </div>
     </div>
 
@@ -625,7 +627,7 @@
       </details>
       <details>
         <summary>Does the trust have to be done by the end of the month?</summary>
-        <p>It might. Coverage can depend on the month the trust is signed and the account is funded. Ask your Medicaid adviser or caseworker for your exact deadline, and include it in your first email to me.</p>
+        <p>It might. Coverage can depend on the month the trust is signed and the account is funded. Ask your Medicaid adviser or caseworker for your exact deadline, and include it on the form.</p>
       </details>
       <details>
         <summary>What should I ask the bank?</summary>
@@ -666,6 +668,7 @@
   </div>
 </section>
 
+</main>
 <div id="footer-placeholder"></div>
 <script src="js/components.js"></script>
 </body>

@@ -49,7 +49,7 @@
 .post-body h2 { font-family: var(--serif); font-size: 24px; font-weight: 500; color: var(--dark); margin: 40px 0 16px; }
 .post-body h3 { font-family: var(--sans); font-size: 17px; font-weight: 600; color: var(--dark); margin: 32px 0 12px; }
 .post-body p { margin-bottom: 18px; }
-.post-body a { color: var(--rose); }
+.post-body a:not(.btn) { color: var(--rose-text); }
 .post-body .callout { margin: 28px 0; }
 .post-cta { background: var(--rose-light); border-radius: var(--radius-lg); padding: 32px; margin: 40px 0; text-align: center; }
 .post-cta h3 { font-family: var(--serif); font-size: 22px; margin-bottom: 10px; color: var(--dark); }
@@ -64,14 +64,14 @@
 .related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
 .related-card { padding: 20px; background: var(--off-white); border-radius: var(--radius-lg); text-decoration: none; }
 .related-card:hover { background: var(--rose-light); }
-.related-card .tag { font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--rose); display: block; margin-bottom: 6px; }
+.related-card .tag { font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--rose-text); display: block; margin-bottom: 6px; }
 .related-card h4 { font-family: var(--serif); font-size: 16px; color: var(--dark); line-height: 1.35; }
 @media (max-width: 600px) { .post-title { font-size: 28px; } .related-grid { grid-template-columns: 1fr; } }
 </style>
 <style>
 .breadcrumbs { max-width: var(--max-w); margin: 0 auto; padding: 14px 40px 0; font-size: 12px; color: var(--light); }
 .breadcrumbs a { color: var(--mid); text-decoration: none; }
-.breadcrumbs a:hover { color: var(--rose); }
+.breadcrumbs a:hover { color: var(--rose-text); }
 .breadcrumbs .sep { margin: 0 8px; color: var(--border); }
 .breadcrumbs .current { color: var(--dark); }
 @media (max-width: 768px) { .breadcrumbs { padding: 12px 20px 0; font-size: 11px; } }
@@ -106,7 +106,8 @@
 <body>
 
 <div id="nav-placeholder"></div>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep">/</span><a href="../blog.html">Resources</a><span class="sep">/</span><span class="current">Estate Planning for New Parents: What You Actually Need in Year One</span></nav>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">/</span><a href="../blog.html">Resources</a><span class="sep" aria-hidden="true">/</span><span class="current">Estate Planning for New Parents: What You Actually Need in Year One</span></nav>
+<main id="main-content" tabindex="-1">
 
 <section class="post-hero">
   <div class="container">
@@ -161,7 +162,7 @@
   <p>The honest answer is that most young families benefit from a trust-based plan more than they expect. But I&rsquo;d rather you start with a will-based plan today than wait another year because a trust feels like too big a step. Something is always better than nothing.</p>
 
   <div class="callout">
-    <h4>What about unmarried parents?</h4>
+    <h4 role="heading" aria-level="3" role="heading">What about unmarried parents?</h4>
     <p>If you&rsquo;re not married, estate planning is even more important. Unmarried partners have no automatic inheritance rights in Kentucky, Indiana, or Ohio. Without a will, your partner gets nothing, everything goes to your child (through a court-appointed guardian) or to your parents. A will and beneficiary designations are the only way to make sure your partner is protected. Powers of attorney are also critical, an unmarried partner has no automatic right to make medical or financial decisions for you.</p>
   </div>
 
@@ -179,7 +180,7 @@
     <h3>Ready to protect your new family?</h3>
     <p>Submit a short intake form. Cooper Law responds within 2 business days under normal circumstances, no pressure, just an honest conversation about what makes sense for your situation.</p>
     <a href="../contact.html" class="btn btn-rose">Request a Consultation</a>
-    <p style="font-size:12px;color:var(--light);margin-top:12px;margin-bottom:0">Or see the full list of <a href="../services.html" style="color:var(--rose)">services and packages &rarr;</a></p>
+    <p style="font-size:12px;color:var(--light);margin-top:12px;margin-bottom:0">Or see the full list of <a href="../services.html" style="color:var(--rose-text)">services and packages &rarr;</a></p>
   </div>
 
   <hr class="post-divider">
@@ -201,6 +202,7 @@
   </div>
 </div>
 
+</main>
 <div id="footer-placeholder"></div>
 <script src="../js/components.js"></script>
 <script>

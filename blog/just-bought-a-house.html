@@ -43,7 +43,7 @@
 <link rel="stylesheet" href="../css/style.css">
 <style>
 .post-hero { padding: 52px 0 40px; background: var(--warm-white); border-bottom: 1px solid var(--border-light); }
-.post-tag { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rose); margin-bottom: 12px; display: block; }
+.post-tag { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rose-text); margin-bottom: 12px; display: block; }
 .post-title { font-family: var(--serif); font-size: clamp(26px, 4vw, 42px); font-weight: 500; line-height: 1.25; margin-bottom: 12px; color: var(--dark); max-width: 720px; }
 .post-subtitle { font-size: 16px; color: var(--mid); line-height: 1.7; max-width: 640px; margin-bottom: 20px; }
 .post-meta { font-size: 12px; color: var(--light); display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
@@ -71,13 +71,13 @@
 .related-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 20px; max-width: 720px; margin-left: auto; margin-right: auto; }
 .related-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 18px; text-decoration: none; display: block; }
 .related-card:hover { box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
-.related-card .tag { font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--rose); margin-bottom: 6px; display: block; }
+.related-card .tag { font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--rose-text); margin-bottom: 6px; display: block; }
 .related-card h4 { font-family: var(--serif); font-size: 16px; font-weight: 500; color: var(--dark); line-height: 1.35; }
 </style>
 <style>
 .breadcrumbs { max-width: var(--max-w); margin: 0 auto; padding: 14px 40px 0; font-size: 12px; color: var(--light); }
 .breadcrumbs a { color: var(--mid); text-decoration: none; }
-.breadcrumbs a:hover { color: var(--rose); }
+.breadcrumbs a:hover { color: var(--rose-text); }
 .breadcrumbs .sep { margin: 0 8px; color: var(--border); }
 .breadcrumbs .current { color: var(--dark); }
 @media (max-width: 768px) { .breadcrumbs { padding: 12px 20px 0; font-size: 11px; } }
@@ -112,7 +112,8 @@
 <body>
 
 <div id="nav-placeholder"></div>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep">/</span><a href="../blog.html">Resources</a><span class="sep">/</span><span class="current">Just Bought a House? Here&rsquo;s Why You Need an Estate Plan Now</span></nav>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">/</span><a href="../blog.html">Resources</a><span class="sep" aria-hidden="true">/</span><span class="current">Just Bought a House? Here&rsquo;s Why You Need an Estate Plan Now</span></nav>
+<main id="main-content" tabindex="-1">
 
 <div class="post-hero">
   <div class="container" style="max-width:760px">
@@ -139,9 +140,9 @@
 
   <p>Lots of assets can pass to your beneficiaries without going through probate. Your 401(k) goes to whoever you named on the beneficiary form. Your life insurance goes to whoever you named on the policy. Your bank account, if you set it up as &ldquo;payable on death&rdquo; or &ldquo;transfer on death,&rdquo; goes directly to your named beneficiary.</p>
 
-  <p>Real estate is different. Unless you take specific steps, your home is titled in your name. When you die, the only way to legally transfer that house to a new owner is through probate court, the public, time-consuming, expensive process that estate planning is designed to avoid.</p>
+  <p>Real estate is different. Unless you take specific steps, your home is titled in your name. When you die, that often means your family has to go through probate court before the house can fully change hands.</p>
 
-  <p>On a $400,000 home, Kentucky probate alone can cost your family $8,000-$16,000 and tie the home up for a year or more. During that time, the home can&rsquo;t be sold, refinanced, or in many cases even maintained without court permission.</p>
+  <p>Probate comes with court costs and attorney fees, and it often takes six months or more. In the meantime, selling or refinancing the home can get complicated, while the mortgage, taxes, and insurance still come due.</p>
 
   <h2>Three ways to fix this</h2>
 
@@ -261,6 +262,7 @@
   </div>
 </div>
 
+</main>
 <div id="footer-placeholder"></div>
 <script src="../js/components.js"></script>
 <script>

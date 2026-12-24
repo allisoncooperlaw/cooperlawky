@@ -22,7 +22,7 @@
 <style>
 .breadcrumbs { max-width: var(--max-w); margin: 0 auto; padding: 14px 40px 0; font-size: 12px; color: var(--light); }
 .breadcrumbs a { color: var(--mid); text-decoration: none; }
-.breadcrumbs a:hover { color: var(--rose); }
+.breadcrumbs a:hover { color: var(--rose-text); }
 .breadcrumbs .sep { margin: 0 8px; color: var(--border); }
 .breadcrumbs .current { color: var(--dark); }
 @media (max-width: 768px) { .breadcrumbs { padding: 12px 20px 0; font-size: 11px; } }
@@ -31,7 +31,8 @@
 <body>
 
 <div id="nav-placeholder"></div>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span class="current">Young Adults</span></nav>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep" aria-hidden="true">/</span><span class="current">Young Adults</span></nav>
+<main id="main-content" tabindex="-1">
 
 <section class="section alt" style="padding:72px 0 56px">
   <div class="container">
@@ -64,7 +65,7 @@
         </ul>
       </div>
       <div class="card" style="display:flex;flex-direction:column;border-color:var(--rose-mid);background:var(--rose-light)">
-        <p style="font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:0.1em;color:var(--rose);margin-bottom:10px">The day after, age 18</p>
+        <p style="font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:0.1em;color:var(--rose-text);margin-bottom:10px">The day after, age 18</p>
         <h3 style="font-size:20px;margin-bottom:14px">You&rsquo;re locked out, unless documents say otherwise</h3>
         <ul style="list-style:none;font-size:14px;color:var(--mid);flex:1;margin:0">
           <li style="padding:8px 0;border-top:1px solid var(--border)">&#10007;&nbsp; HIPAA blocks doctors from telling you anything</li>
@@ -89,10 +90,10 @@
     <span class="eyebrow">When this matters most</span>
     <h2>Real scenarios where these documents are critical</h2>
     <div class="grid-2" style="margin-top:24px">
-      <div class="card"><div class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8.5L12 4l10 4.5-10 4.5z"/><path d="M6 10.5V15c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5v-4.5"/><path d="M22 8.5V14"/></svg></div><h4>Going away to college</h4><p>Your child is 300 miles away at school. They&rsquo;re in an accident. The hospital calls you, but they can&rsquo;t tell you anything or let you make treatment decisions without a medical POA on file.</p></div>
-      <div class="card"><div class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L3 10.5l6.5 2.5L12 20l3-6 6-11z"/><path d="M9.5 13L21 3"/></svg></div><h4>Study abroad</h4><p>Your child is overseas. A medical emergency happens. Without a healthcare proxy and POA, you have no legal standing to coordinate care, manage finances, or make decisions, from any distance.</p></div>
-      <div class="card"><div class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l1.6-4.2A2 2 0 018.5 7.5h7a2 2 0 011.9 1.3L19 13"/><path d="M4 13h16v4H4z"/><circle cx="7.5" cy="17.5" r="1.3"/><circle cx="16.5" cy="17.5" r="1.3"/></svg></div><h4>Car accident</h4><p>Your 19-year-old is in a serious car accident. They&rsquo;re unconscious. Without documents, you may not be able to authorize surgery, access their insurance information, or manage their finances during recovery.</p></div>
-      <div class="card"><div class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-6 8 6"/><path d="M6 10v9h12v-9"/><path d="M10 19v-5h4v5"/></svg></div><h4>First apartment, first job</h4><p>Your adult child has their own lease, their own bank account, their own life. If something happens and they can&rsquo;t manage their own affairs, nobody has legal authority to step in without a POA.</p></div>
+      <div class="card"><div class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8.5L12 4l10 4.5-10 4.5z"/><path d="M6 10.5V15c0 1.4 2.7 2.5 6 2.5s6-1.1 6-2.5v-4.5"/><path d="M22 8.5V14"/></svg></div><h4 role="heading" aria-level="3">Going away to college</h4><p>Your child is 300 miles away at school. They&rsquo;re in an accident. The hospital calls you, but they can&rsquo;t tell you anything or let you make treatment decisions without a medical POA on file.</p></div>
+      <div class="card"><div class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L3 10.5l6.5 2.5L12 20l3-6 6-11z"/><path d="M9.5 13L21 3"/></svg></div><h4 role="heading" aria-level="3">Study abroad</h4><p>Your child is overseas. A medical emergency happens. Without a healthcare proxy and POA, you have no legal standing to coordinate care, manage finances, or make decisions, from any distance.</p></div>
+      <div class="card"><div class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l1.6-4.2A2 2 0 018.5 7.5h7a2 2 0 011.9 1.3L19 13"/><path d="M4 13h16v4H4z"/><circle cx="7.5" cy="17.5" r="1.3"/><circle cx="16.5" cy="17.5" r="1.3"/></svg></div><h4 role="heading" aria-level="3">Car accident</h4><p>Your 19-year-old is in a serious car accident. They&rsquo;re unconscious. Without documents, you may not be able to authorize surgery, access their insurance information, or manage their finances during recovery.</p></div>
+      <div class="card"><div class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-6 8 6"/><path d="M6 10v9h12v-9"/><path d="M10 19v-5h4v5"/></svg></div><h4 role="heading" aria-level="3">First apartment, first job</h4><p>Your adult child has their own lease, their own bank account, their own life. If something happens and they can&rsquo;t manage their own affairs, nobody has legal authority to step in without a POA.</p></div>
     </div>
   </div>
 </section>
@@ -115,8 +116,8 @@
     <div class="grid-3" style="margin-top:28px;align-items:stretch">
 
       <div class="card featured" style="padding:28px;display:flex;flex-direction:column;position:relative">
-        <span style="position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--rose);color:#fff;font-size:10px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:5px 14px;border-radius:20px">Most Popular</span>
-        <p style="font-size:10px;font-weight:500;text-transform:uppercase;letter-spacing:0.1em;color:var(--rose);margin-bottom:6px">Tier 1 &middot; Essentials</p>
+        <span style="position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--rose-text);color:#fff;font-size:10px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;padding:5px 14px;border-radius:20px">Most Popular</span>
+        <p style="font-size:10px;font-weight:500;text-transform:uppercase;letter-spacing:0.1em;color:var(--rose-text);margin-bottom:6px">Tier 1 &middot; Essentials</p>
         <h3 style="font-size:18px;margin-bottom:6px">The Essentials Plan</h3>
         <p style="font-size:13px;color:var(--mid);line-height:1.6;margin-bottom:12px">For most young adults with no real assets, just the documents that let you step in if something goes wrong.</p>
         <p style="font-family:var(--serif);font-size:38px;font-weight:500;color:var(--dark);line-height:1;margin-bottom:4px">1-2 weeks</p>
@@ -191,15 +192,15 @@
     <h2>The legal documents every college student should have on file</h2>
     <p class="lead" style="max-width:700px">Before move-in day, make sure these are signed and stored somewhere you can reach them fast. It&rsquo;s the checklist most families don&rsquo;t know exists, until the moment they need it.</p>
     <div class="grid-2" style="margin-top:20px">
-      <div class="card"><h4>HIPAA authorization</h4><p>Lets named family members receive medical information from doctors and hospitals. Without it, providers legally can&rsquo;t share anything, even in an emergency.</p></div>
-      <div class="card"><h4>Healthcare power of attorney</h4><p>Names you (or another trusted adult) to make medical decisions if your child can&rsquo;t speak for themselves.</p></div>
-      <div class="card"><h4>Durable (financial) power of attorney</h4><p>Lets you handle tuition, bank accounts, insurance, and bills if your child is incapacitated or simply unreachable abroad.</p></div>
-      <div class="card"><h4>Living will / advance directive</h4><p>Puts your child&rsquo;s own wishes about end-of-life care in writing, so no one is left guessing.</p></div>
+      <div class="card"><h4 role="heading" aria-level="3">HIPAA authorization</h4><p>Lets named family members receive medical information from doctors and hospitals. Without it, providers legally can&rsquo;t share anything, even in an emergency.</p></div>
+      <div class="card"><h4 role="heading" aria-level="3">Healthcare power of attorney</h4><p>Names you (or another trusted adult) to make medical decisions if your child can&rsquo;t speak for themselves.</p></div>
+      <div class="card"><h4 role="heading" aria-level="3">Durable (financial) power of attorney</h4><p>Lets you handle tuition, bank accounts, insurance, and bills if your child is incapacitated or simply unreachable abroad.</p></div>
+      <div class="card"><h4 role="heading" aria-level="3">Living will / advance directive</h4><p>Puts your child&rsquo;s own wishes about end-of-life care in writing, so no one is left guessing.</p></div>
     </div>
     <p style="font-size:13px;color:var(--mid);margin-top:14px">A <strong style="color:var(--dark)">FERPA release</strong> is worth adding too, so the school can share grades and records with you, ask about including one.</p>
 
     <div class="callout green" style="margin-top:24px">
-      <h4>Works wherever your child is at school</h4>
+      <h4 role="heading" aria-level="3">Works wherever your child is at school</h4>
       <p>Cooper Law is licensed in Kentucky, Indiana, and Ohio and works fully remotely. Whether your student is in Lexington, at Purdue, in Cincinnati, or studying abroad, everything is handled by phone or video with electronic delivery and step-by-step signing instructions, no office visit required.</p>
     </div>
   </div>
@@ -210,10 +211,10 @@
     <span class="eyebrow">Common Questions</span>
     <h2 style="margin-bottom:24px">Questions parents ask</h2>
     <div class="grid-2">
-      <div class="card"><h4>Does my child really need a will at 18?</h4><p>For most young adults, the will is simple, but it matters. It names who receives their belongings and, more importantly, ensures the legal framework is in place. The real value of these packages is the POA and medical documents.</p></div>
-      <div class="card"><h4>Can&rsquo;t we just add our child to our own estate plan?</h4><p>No, your estate plan protects <em>your</em> assets and names <em>your</em> agents. Your child needs their own documents that name <em>you</em> as their agent. These are separate legal instruments.</p></div>
-      <div class="card"><h4>What if my child is away at school in another state?</h4><p>Cooper Law is licensed in Kentucky, Indiana, and Ohio. Documents can be prepared remotely and delivered electronically with signing instructions. Your child doesn&rsquo;t need to be in Louisville.</p></div>
-      <div class="card"><h4>Why are these discounted?</h4><p>Because protecting young adults shouldn&rsquo;t be a luxury. These documents can be the difference between a parent walking into a hospital and being told &ldquo;we can&rsquo;t share information&rdquo;, or being able to help. I never want cost to be the reason a family doesn&rsquo;t have these protections in place. The young adult tiers are priced as accessibly as I can sustainably make them, because helping families protect the people they love is the whole point.</p></div>
+      <div class="card"><h4 role="heading" aria-level="3">Does my child really need a will at 18?</h4><p>For most young adults, the will is simple, but it matters. It names who receives their belongings and, more importantly, ensures the legal framework is in place. The real value of these packages is the POA and medical documents.</p></div>
+      <div class="card"><h4 role="heading" aria-level="3">Can&rsquo;t we just add our child to our own estate plan?</h4><p>No, your estate plan protects <em>your</em> assets and names <em>your</em> agents. Your child needs their own documents that name <em>you</em> as their agent. These are separate legal instruments.</p></div>
+      <div class="card"><h4 role="heading" aria-level="3">What if my child is away at school in another state?</h4><p>Cooper Law is licensed in Kentucky, Indiana, and Ohio. Documents can be prepared remotely and delivered electronically with signing instructions. Your child doesn&rsquo;t need to be in Louisville.</p></div>
+      <div class="card"><h4 role="heading" aria-level="3">Why are these discounted?</h4><p>Because protecting young adults shouldn&rsquo;t be a luxury. These documents can be the difference between a parent walking into a hospital and being told &ldquo;we can&rsquo;t share information&rdquo;, or being able to help. I never want cost to be the reason a family doesn&rsquo;t have these protections in place. The young adult tiers are priced as accessibly as I can sustainably make them, because helping families protect the people they love is the whole point.</p></div>
     </div>
   </div>
 </section>
@@ -224,6 +225,7 @@
   <a href="contact.html" class="btn btn-rose">Request a Consultation</a>
 </div>
 
+</main>
 <div id="footer-placeholder"></div>
 <script src="js/components.js"></script>
 </body>

@@ -49,7 +49,7 @@
 <style>
 .breadcrumbs { max-width: var(--max-w); margin: 0 auto; padding: 14px 40px 0; font-size: 12px; color: var(--light); }
 .breadcrumbs a { color: var(--mid); text-decoration: none; }
-.breadcrumbs a:hover { color: var(--rose); }
+.breadcrumbs a:hover { color: var(--rose-text); }
 .breadcrumbs .sep { margin: 0 8px; color: var(--border); }
 .breadcrumbs .current { color: var(--dark); }
 @media (max-width: 768px) { .breadcrumbs { padding: 12px 20px 0; font-size: 11px; } }
@@ -84,7 +84,8 @@
 <body>
 
 <div id="nav-placeholder"></div>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><a href="services.html">Locations</a><span class="sep">/</span><span class="current">Bowling Green Estate Planning Attorney</span></nav>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep" aria-hidden="true">/</span><a href="services.html">Locations</a><span class="sep" aria-hidden="true">/</span><span class="current">Bowling Green Estate Planning Attorney</span></nav>
+<main id="main-content" tabindex="-1">
 
 <!-- HERO -->
 <section class="section alt" style="padding:56px 0 40px">
@@ -108,19 +109,19 @@
 
     <div class="grid-3" style="margin-top:24px">
       <div class="card">
-        <p style="font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:0.12em;color:var(--rose);margin-bottom:6px">Standard timeline</p>
-        <h4>4-6 weeks, fully remote</h4>
+        <p style="font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:0.12em;color:var(--rose-text);margin-bottom:6px">Standard timeline</p>
+        <h4 role="heading" aria-level="3">4-6 weeks, fully remote</h4>
         <p>Intake form, video discovery call, drafting, video review meeting, and signing with a local notary. A flat fee is quoted in writing before any work begins, and individual documents move considerably faster than a full plan.</p>
       </div>
       <div class="card">
-        <p style="font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:0.12em;color:var(--rose);margin-bottom:6px">Priority Planning</p>
-        <h4>5 business days</h4>
+        <p style="font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:0.12em;color:var(--rose-text);margin-bottom:6px">Priority Planning</p>
+        <h4 role="heading" aria-level="3">5 business days</h4>
         <p>Need it faster than standard but not Estate Planning 911 speed? Priority Planning compresses the timeline. Available on most packages for an additional fee.</p>
       </div>
       <div class="card">
-        <p style="font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:0.12em;color:#E86A2C;margin-bottom:6px">Estate Planning 911</p>
-        <h4>48-72 hours</h4>
-        <p>True emergencies: surgery, hospital, travel deadline. Will-based or trust-based, both delivered in 48-72 hours with a flat fee quoted the same day you call.<a href="emergency.html" style="color:#E86A2C;font-weight:500">Learn more &rarr;</a></p>
+        <p style="font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:0.12em;color:#B8460E;margin-bottom:6px">Estate Planning 911</p>
+        <h4 role="heading" aria-level="3">48-72 hours</h4>
+        <p>True emergencies: surgery, hospital, travel deadline. Will-based or trust-based, both delivered in 48-72 hours with a flat fee quoted the same day you call.<a href="emergency.html" style="color:#B8460E;font-weight:500">Learn more &rarr;</a></p>
       </div>
     </div>
   </div>
@@ -157,19 +158,19 @@
 
     <div class="grid-2" style="margin-top:24px">
       <div class="card">
-        <h4>Wills &amp; will-based plans</h4>
+        <h4 role="heading" aria-level="3">Wills &amp; will-based plans</h4>
         <p>Standalone wills, the Essential Three ancillary documents bundle, and complete will-based plans. Best for families with simpler situations and minimal real estate.</p>
       </div>
       <div class="card featured">
-        <h4>Trust-based Family Protection Plans</h4>
+        <h4 role="heading" aria-level="3">Trust-based Family Protection Plans</h4>
         <p>The most common choice for Bowling Green families with a home and/or minor children. Avoids probate, keeps your affairs private, coordinates with your tax and financial picture. Available for individuals and couples, with joint or separate trusts.</p>
       </div>
       <div class="card">
-        <h4>Young Adult Protection Plans</h4>
+        <h4 role="heading" aria-level="3">Young Adult Protection Plans</h4>
         <p>Three tiers for clients under 25, most completed within one to two weeks. Critical for parents of college students, kids heading to study abroad, or young adults in their first job.</p>
       </div>
       <div class="card">
-        <h4>Estate Planning 911 (emergency)</h4>
+        <h4 role="heading" aria-level="3">Estate Planning 911 (emergency)</h4>
         <p>48-72 hour turnaround for surgeries, diagnoses, travel deadlines, and family crises. Will-based or trust-based, quoted the same day you call.</p>
       </div>
     </div>
@@ -185,15 +186,15 @@
 
     <div class="grid-3">
       <div class="card">
-        <h4>JD &middot; Legal foundation</h4>
+        <h4 role="heading" aria-level="3">JD &middot; Legal foundation</h4>
         <p>Licensed to practice law in Kentucky, Indiana, and Ohio. Wills, trusts, powers of attorney, and healthcare directives drafted for your state&rsquo;s specific requirements.</p>
       </div>
       <div class="card">
-        <h4>CPA &middot; Tax integration</h4>
+        <h4 role="heading" aria-level="3">CPA &middot; Tax integration</h4>
         <p>Estate planning isn&rsquo;t separate from tax planning. With a CPA background, your estate plan is built with tax implications in mind from the start.</p>
       </div>
       <div class="card">
-        <h4>CFP&reg; &middot; Financial coordination</h4>
+        <h4 role="heading" aria-level="3">CFP&reg; &middot; Financial coordination</h4>
         <p>Retirement accounts, beneficiary designations, and wealth transfer are part of the plan, not separate conversations. Your existing financial advisor stays part of the team.</p>
       </div>
     </div>
@@ -205,9 +206,10 @@
   <h2>Ready to protect the people you love?</h2>
   <p>Submit a short intake form. I&rsquo;ll review it and follow up with a flat-fee quote for your specific situation.</p>
   <a href="contact.html" class="btn btn-rose">Request a Consultation</a>
-  <p style="font-size:12px;color:rgba(255,255,255,0.7);margin-top:12px">Serving Bowling Green and across Kentucky &bull; Licensed in KY, IN &amp; OH</p>
+  <p style="font-size:12px;color:var(--mid);margin-top:12px">Serving Bowling Green and across Kentucky &bull; Licensed in KY, IN &amp; OH</p>
 </div>
 
+</main>
 <div id="footer-placeholder"></div>
 <script src="js/components.js"></script>
 </body>

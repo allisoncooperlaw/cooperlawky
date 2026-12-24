@@ -43,7 +43,7 @@
 <link rel="stylesheet" href="../css/style.css">
 <style>
 .post-hero { padding: 52px 0 40px; background: var(--warm-white); border-bottom: 1px solid var(--border-light); }
-.post-tag { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rose); margin-bottom: 12px; display: block; }
+.post-tag { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rose-text); margin-bottom: 12px; display: block; }
 .post-title { font-family: var(--serif); font-size: clamp(26px, 4vw, 42px); font-weight: 500; line-height: 1.25; margin-bottom: 12px; color: var(--dark); max-width: 720px; }
 .post-subtitle { font-size: 16px; color: var(--mid); line-height: 1.7; max-width: 640px; margin-bottom: 20px; }
 .post-meta { font-size: 12px; color: var(--light); display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
@@ -71,13 +71,13 @@
 .related-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 20px; max-width: 720px; margin-left: auto; margin-right: auto; }
 .related-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 18px; text-decoration: none; display: block; }
 .related-card:hover { box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
-.related-card .tag { font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--rose); margin-bottom: 6px; display: block; }
+.related-card .tag { font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--rose-text); margin-bottom: 6px; display: block; }
 .related-card h4 { font-family: var(--serif); font-size: 16px; font-weight: 500; color: var(--dark); line-height: 1.35; }
 </style>
 <style>
 .breadcrumbs { max-width: var(--max-w); margin: 0 auto; padding: 14px 40px 0; font-size: 12px; color: var(--light); }
 .breadcrumbs a { color: var(--mid); text-decoration: none; }
-.breadcrumbs a:hover { color: var(--rose); }
+.breadcrumbs a:hover { color: var(--rose-text); }
 .breadcrumbs .sep { margin: 0 8px; color: var(--border); }
 .breadcrumbs .current { color: var(--dark); }
 @media (max-width: 768px) { .breadcrumbs { padding: 12px 20px 0; font-size: 11px; } }
@@ -112,7 +112,8 @@
 <body>
 
 <div id="nav-placeholder"></div>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep">/</span><a href="../blog.html">Resources</a><span class="sep">/</span><span class="current">How Remote Estate Planning Actually Works (Step by Step)</span></nav>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">/</span><a href="../blog.html">Resources</a><span class="sep" aria-hidden="true">/</span><span class="current">How Remote Estate Planning Actually Works (Step by Step)</span></nav>
+<main id="main-content" tabindex="-1">
 
 <div class="post-hero">
   <div class="container" style="max-width:760px">
@@ -224,7 +225,7 @@
   <p>This is one of the most common places online estate planning fails, and one of the most important parts of doing it right.</p>
 
   <div class="post-callout">
-    <p><strong>Read more about why trust funding matters:</strong> <a href="unfunded-trust-mistakes.html" style="color:var(--rose);font-weight:500">You Have a Trust. But Does It Actually Hold Anything? &rarr;</a></p>
+    <p><strong>Read more about why trust funding matters:</strong> <a href="unfunded-trust-mistakes.html" style="color:var(--rose-text);font-weight:500">You Have a Trust. But Does It Actually Hold Anything? &rarr;</a></p>
   </div>
 
   <h2>What about complications?</h2>
@@ -262,4 +263,74 @@
   <div class="post-cta">
     <h3>Ready to start a remote estate plan?</h3>
     <p>Submit a short intake form. We&rsquo;ll get on a call, talk through what you need, and you&rsquo;ll have a clear, flat-fee quote before you commit to anything.</p>
-    <a href="../contact.html" class="btn btn-rose">Request a Consultat
+    <a href="../contact.html" class="btn btn-rose">Request a Consultation</a>
+  </div>
+
+  <hr class="post-divider">
+
+  <div class="post-cta">
+    <h3>Need documents before your surgery?</h3>
+    <p>Priority Planning delivers your complete emergency document set (will, durable POA, living will, and medical POA) in 48-72 hours. Flat fee. No surprises.</p>
+    <div class="btn-group" style="justify-content:center">
+      <a href="../emergency.html" class="btn btn-green">Learn About Priority Planning</a>
+      <a href="../contact.html" class="btn btn-outline">Request a Consultation</a>
+    </div>
+    <p style="font-size:12px;color:var(--light);margin-top:12px">Have a surgery scheduled this week? Call directly: <strong style="color:var(--dark)">502-754-1351</strong></p>
+  </div>
+
+  <hr class="post-divider">
+
+  <!-- AUTHOR BIO -->
+  <div class="post-author">
+    <div class="post-author-photo">
+      <img src="../images/allison.jpg" alt="Allison Cooper">
+    </div>
+    <div>
+      <div class="post-author-name">Allison Cooper, JD, CPA, CFP&reg;</div>
+      <div class="post-author-bio">Allison is an estate planning attorney licensed in Kentucky, Indiana, and Ohio. She holds a JD, CPA license, and CFP&reg; certification, which means she looks at the legal, tax, and financial picture of your estate plan at the same time. Cooper Law is a remote-first, flat-fee practice serving families across all three states.</div>
+    </div>
+  </div>
+
+</div>
+<!-- END POST CONTENT -->
+
+<!-- RELATED POSTS -->
+<div class="related-posts">
+  <div style="max-width:720px;margin:0 auto">
+    <span class="eyebrow">Keep reading</span>
+    <h3 style="font-size:20px;margin-bottom:0">More from Cooper Law</h3>
+  </div>
+  <div class="related-grid">
+    <a href="what-an-estate-planning-attorney-does.html" class="related-card">
+      <span class="tag">Basics</span>
+      <h4>What Does an Estate Planning Attorney Actually Do?</h4>
+    </a>
+    <a href="will-vs-trust.html" class="related-card">
+      <span class="tag">Basics</span>
+      <h4>Will vs. Trust: Which One Does Your Family Actually Need?</h4>
+    </a>
+  </div>
+</div>
+
+</main>
+<div id="footer-placeholder"></div>
+<script src="../js/components.js"></script>
+<script>
+// Fix nav paths for blog subdirectory
+document.addEventListener('DOMContentLoaded', () => {
+  // Update all nav links to be relative to root
+  const navLinks = document.querySelectorAll('.nav-links a, .nav-cta-btn, .nav-mobile-menu a');
+  navLinks.forEach(link => {
+    const href = link.getAttribute('href');
+    if (href && !href.startsWith('http') && !href.startsWith('#') && !href.startsWith('../')) {
+      link.setAttribute('href', '../' + href);
+    }
+  });
+  const logoLink = document.querySelector('.nav-logo');
+  if (logoLink) logoLink.setAttribute('href', '../index.html');
+  const logoImg = document.querySelector('.nav-logo img');
+  if (logoImg) logoImg.setAttribute('src', '../images/logo.svg');
+});
+</script>
+</body>
+</html>

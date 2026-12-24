@@ -69,7 +69,7 @@
 /* How my service works */
 .mt-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 24px; }
 .mt-step { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 22px; }
-.mt-step-num { font-family: var(--serif); font-size: 26px; font-weight: 500; color: var(--rose); margin-bottom: 8px; }
+.mt-step-num { font-family: var(--serif); font-size: 26px; font-weight: 500; color: var(--rose-text); margin-bottom: 8px; }
 .mt-step h4 { font-family: var(--sans); font-size: 14px; font-weight: 600; color: var(--dark); margin-bottom: 6px; }
 .mt-step p { font-size: 13px; color: var(--mid); line-height: 1.65; }
 .mt-service-pills { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 22px; }
@@ -88,7 +88,7 @@
 .mt-faq details { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 12px; padding: 4px 4px; }
 .mt-faq summary { font-family: var(--sans); font-size: 15px; font-weight: 600; color: var(--dark); cursor: pointer; padding: 16px 48px 16px 20px; list-style: none; position: relative; }
 .mt-faq summary::-webkit-details-marker { display: none; }
-.mt-faq summary::after { content: "+"; position: absolute; right: 20px; top: 14px; font-size: 20px; color: var(--rose); font-weight: 400; }
+.mt-faq summary::after { content: "+"; position: absolute; right: 20px; top: 14px; font-size: 20px; color: var(--rose-text); font-weight: 400; }
 .mt-faq details[open] summary::after { content: "\2013"; }
 .mt-faq details p { font-size: 14px; color: var(--mid); line-height: 1.75; padding: 0 20px 18px; margin: 0; }
 
@@ -97,7 +97,7 @@
 /* Breadcrumbs */
 .breadcrumbs { max-width: var(--max-w); margin: 0 auto; padding: 14px 40px 0; font-size: 12px; color: var(--light); }
 .breadcrumbs a { color: var(--mid); text-decoration: none; }
-.breadcrumbs a:hover { color: var(--rose); }
+.breadcrumbs a:hover { color: var(--rose-text); }
 .breadcrumbs .sep { margin: 0 8px; color: var(--border); }
 .breadcrumbs .current { color: var(--dark); }
 
@@ -195,7 +195,8 @@
 <body>
 
 <div id="nav-placeholder"></div>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><a href="miller-trust.html">Miller Trust</a><span class="sep">/</span><span class="current">Kentucky</span></nav>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep" aria-hidden="true">/</span><a href="miller-trust.html">Miller Trust</a><span class="sep" aria-hidden="true">/</span><span class="current">Kentucky</span></nav>
+<main id="main-content" tabindex="-1">
 
 <div class="mt-hero">
   <div class="container">
@@ -203,9 +204,10 @@
     <h1 class="mt-headline">Kentucky Miller Trust <span style="color:var(--rose-dark)">(Qualified Income Trust)</span></h1>
     <p class="mt-sub">If your loved one&rsquo;s income is over Kentucky&rsquo;s limit for long-term care Medicaid, this trust may be what lets them qualify. In Kentucky, a signed trust isn&rsquo;t the finish line. The state also has to review and approve it.</p>
     <div class="mt-hero-ctas">
-      <a href="mailto:millertrust@cooperlawky.com?subject=Kentucky%20Miller%20Trust" class="btn btn-rose">Get Your Kentucky Miller Trust</a>
+      <a href="https://acooperlaw.cliogrow.com/intake/0c24e7624605dae910f53e629b922774" target="_blank" rel="noopener" class="btn btn-rose">Get Your Kentucky Miller Trust</a>
       <a href="miller-trust.html" class="btn btn-outline">New to this? Start here</a>
     </div>
+    <p style="font-size:14px;color:var(--mid);margin:14px 0 0">About 5 minutes, and you can leave blanks. Rather talk first? Call <a href="tel:5027541351" style="color:var(--rose-dark);font-weight:500">502-754-1351</a> or <a href="mailto:millertrust@cooperlawky.com?subject=Miller%20Trust" style="color:var(--rose-dark);font-weight:500">email me</a>.</p>
   </div>
 </div>
 
@@ -225,19 +227,19 @@
     <h2 class="mt-h2">Four things to know in Kentucky</h2>
     <div class="mt-twocol">
       <div class="mt-col">
-        <h4>The state approves each trust.</h4>
+        <h4 role="heading" aria-level="3">The state approves each trust.</h4>
         <p style="font-size:14px;color:var(--mid);line-height:1.75;margin:0">Kentucky&rsquo;s Department for Community Based Services (DCBS) reviews and approves every Qualified Income Trust. Mistakes in the document can cost you time you don&rsquo;t have.</p>
       </div>
       <div class="mt-col">
-        <h4>The account has to be new.</h4>
+        <h4 role="heading" aria-level="3">The account has to be new.</h4>
         <p style="font-size:14px;color:var(--mid);line-height:1.75;margin:0">You can&rsquo;t use an account your loved one already has, and savings can&rsquo;t go into it.</p>
       </div>
       <div class="mt-col">
-        <h4>Ask before you spend.</h4>
+        <h4 role="heading" aria-level="3">Ask before you spend.</h4>
         <p style="font-size:14px;color:var(--mid);line-height:1.75;margin:0">The trustee is expected to check with DCBS about payments before making them. When in doubt, ask.</p>
       </div>
       <div class="mt-col">
-        <h4>The power of attorney has to say it.</h4>
+        <h4 role="heading" aria-level="3">The power of attorney has to say it.</h4>
         <p style="font-size:14px;color:var(--mid);line-height:1.75;margin:0">Kentucky law lets an agent create a trust only if the power of attorney expressly gives that power.</p>
       </div>
     </div>
@@ -251,7 +253,7 @@
     <p class="mt-lead">Adult children often handle this from another city or state. That&rsquo;s fine. I work remotely, and the trust arrives as a PDF with signing instructions.</p>
     <div class="mt-twocol">
       <div class="mt-col">
-        <h4>What I do</h4>
+        <h4 role="heading" aria-level="3">What I do</h4>
         <ul class="mt-list yes">
           <li>Review the power of attorney or guardianship order, so we know who can sign</li>
           <li>Prepare the trust for Kentucky</li>
@@ -260,7 +262,7 @@
         </ul>
       </div>
       <div class="mt-col">
-        <h4>What your adviser or caseworker does</h4>
+        <h4 role="heading" aria-level="3">What your adviser or caseworker does</h4>
         <ul style="margin:0 0 0 20px;font-size:14px;color:var(--mid);line-height:1.9">
           <li>Decides whether you qualify, and handles the application</li>
           <li>Tells you how much to deposit each month</li>
@@ -268,8 +270,8 @@
         </ul>
       </div>
     </div>
-    <p class="mt-lead" style="margin-top:24px">It&rsquo;s a flat fee, and you&rsquo;ll know it before I start. If you have a deadline, please put it in your first email.</p>
-    <div class="mt-hero-ctas" style="margin-top:12px"><a href="mailto:millertrust@cooperlawky.com?subject=Kentucky%20Miller%20Trust" class="btn btn-rose">Get Your Kentucky Miller Trust</a></div>
+    <p class="mt-lead" style="margin-top:24px">It&rsquo;s a flat fee, and you&rsquo;ll know it before I start. If you have a deadline, please put it on the form.</p>
+    <div class="mt-hero-ctas" style="margin-top:12px"><a href="https://acooperlaw.cliogrow.com/intake/0c24e7624605dae910f53e629b922774" target="_blank" rel="noopener" class="btn btn-rose">Get Your Kentucky Miller Trust</a></div>
   </div>
 </section>
 
@@ -302,6 +304,7 @@
   </div>
 </section>
 
+</main>
 <div id="footer-placeholder"></div>
 <script src="js/components.js"></script>
 </body>

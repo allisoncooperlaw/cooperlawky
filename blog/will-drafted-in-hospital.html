@@ -43,7 +43,7 @@
 <link rel="stylesheet" href="../css/style.css">
 <style>
 .post-hero { padding: 52px 0 40px; background: var(--warm-white); border-bottom: 1px solid var(--border-light); }
-.post-tag { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: #E86A2C; margin-bottom: 12px; display: block; }
+.post-tag { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: #B8460E; margin-bottom: 12px; display: block; }
 .post-title { font-family: var(--serif); font-size: clamp(26px, 4vw, 42px); font-weight: 500; line-height: 1.25; margin-bottom: 12px; color: var(--dark); max-width: 720px; }
 .post-subtitle { font-size: 16px; color: var(--mid); line-height: 1.7; max-width: 640px; margin-bottom: 20px; }
 .post-meta { font-size: 12px; color: var(--light); display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
@@ -61,7 +61,7 @@
 .post-cta { background: #FFF4EE; border: 1px solid #E86A2C; border-radius: var(--radius-lg); padding: 28px 32px; margin: 40px 0; text-align: center; }
 .post-cta h3 { font-family: var(--sans); font-size: 18px; margin-bottom: 8px; }
 .post-cta p { font-size: 14px; margin-bottom: 18px; }
-.post-cta .btn { background: #E86A2C; border-color: #E86A2C; }
+.post-cta .btn { background: #B8460E; border-color: #B8460E; }
 .post-divider { border: none; border-top: 1px solid var(--border-light); margin: 36px 0; }
 .post-author { display: flex; align-items: center; gap: 16px; padding: 24px 0; border-top: 1px solid var(--border-light); }
 .post-author-photo { width: 56px; height: 56px; border-radius: 50%; background: var(--rose-light); overflow: hidden; flex-shrink: 0; }
@@ -72,13 +72,13 @@
 .related-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 20px; max-width: 720px; margin-left: auto; margin-right: auto; }
 .related-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 18px; text-decoration: none; display: block; }
 .related-card:hover { box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
-.related-card .tag { font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--rose); margin-bottom: 6px; display: block; }
+.related-card .tag { font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--rose-text); margin-bottom: 6px; display: block; }
 .related-card h4 { font-family: var(--serif); font-size: 16px; font-weight: 500; color: var(--dark); line-height: 1.35; }
 </style>
 <style>
 .breadcrumbs { max-width: var(--max-w); margin: 0 auto; padding: 14px 40px 0; font-size: 12px; color: var(--light); }
 .breadcrumbs a { color: var(--mid); text-decoration: none; }
-.breadcrumbs a:hover { color: var(--rose); }
+.breadcrumbs a:hover { color: var(--rose-text); }
 .breadcrumbs .sep { margin: 0 8px; color: var(--border); }
 .breadcrumbs .current { color: var(--dark); }
 @media (max-width: 768px) { .breadcrumbs { padding: 12px 20px 0; font-size: 11px; } }
@@ -113,7 +113,8 @@
 <body>
 
 <div id="nav-placeholder"></div>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep">/</span><a href="../blog.html">Resources</a><span class="sep">/</span><span class="current">Can You Get a Will Drafted in a Hospital?</span></nav>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">/</span><a href="../blog.html">Resources</a><span class="sep" aria-hidden="true">/</span><span class="current">Can You Get a Will Drafted in a Hospital?</span></nav>
+<main id="main-content" tabindex="-1">
 
 <div class="post-hero">
   <div class="container" style="max-width:760px">
@@ -232,7 +233,7 @@
   <p>If you&rsquo;re reading this because a parent, spouse, or loved one is in the hospital and doesn&rsquo;t have estate planning in place:</p>
 
   <ol>
-    <li><strong>Call us directly:</strong> <a href="tel:5027541351" style="color:#E86A2C;font-weight:500">502-754-1351</a></li>
+    <li><strong>Call us directly:</strong> <a href="tel:5027541351" style="color:#B8460E;font-weight:500">502-754-1351</a></li>
     <li>Be ready to describe the medical situation honestly</li>
     <li>Know the loved one&rsquo;s general financial picture (you don&rsquo;t need exact numbers, just &ldquo;owns a home, has retirement accounts, etc.&rdquo;)</li>
     <li>Have a sense of who they&rsquo;d want as executor, guardian, and decision-makers</li>
@@ -242,7 +243,7 @@
 
   <div class="post-cta">
     <h3>Need bedside estate planning right now?</h3>
-    <p>Call <strong><a href="tel:5027541351" style="color:#E86A2C">502-754-1351</a></strong> or submit the emergency intake form. Estate Planning 911 requests are handled ahead of standard intake.</p>
+    <p>Call <strong><a href="tel:5027541351" style="color:#B8460E">502-754-1351</a></strong> or submit the emergency intake form. Estate Planning 911 requests are handled ahead of standard intake.</p>
     <a href="../emergency.html" class="btn btn-rose">Estate Planning 911</a>
   </div>
 
@@ -277,6 +278,7 @@
   </div>
 </div>
 
+</main>
 <div id="footer-placeholder"></div>
 <script src="../js/components.js"></script>
 <script>

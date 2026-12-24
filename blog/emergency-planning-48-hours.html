@@ -43,7 +43,7 @@
 <link rel="stylesheet" href="../css/style.css">
 <style>
 .post-hero { padding: 52px 0 40px; background: #FFF4EE; border-bottom: 3px solid #E86A2C; }
-.post-tag { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: #E86A2C; margin-bottom: 12px; display: block; }
+.post-tag { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: #B8460E; margin-bottom: 12px; display: block; }
 .post-title { font-family: var(--serif); font-size: clamp(26px, 4vw, 42px); font-weight: 500; line-height: 1.25; margin-bottom: 12px; color: var(--dark); max-width: 720px; }
 .post-subtitle { font-size: 16px; color: var(--mid); line-height: 1.7; max-width: 640px; margin-bottom: 20px; }
 .post-meta { font-size: 12px; color: var(--light); display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
@@ -60,7 +60,7 @@
 .post-cta { background: #FFF4EE; border: 1px solid #E86A2C; border-radius: var(--radius-lg); padding: 28px 32px; margin: 40px 0; text-align: center; }
 .post-cta h3 { font-family: var(--sans); font-size: 18px; margin-bottom: 8px; }
 .post-cta p { font-size: 14px; margin-bottom: 18px; }
-.post-cta .btn { background: #E86A2C; border-color: #E86A2C; }
+.post-cta .btn { background: #B8460E; border-color: #B8460E; }
 .post-divider { border: none; border-top: 1px solid var(--border-light); margin: 36px 0; }
 .post-author { display: flex; align-items: center; gap: 16px; padding: 24px 0; border-top: 1px solid var(--border-light); }
 .post-author-photo { width: 56px; height: 56px; border-radius: 50%; background: var(--rose-light); overflow: hidden; flex-shrink: 0; }
@@ -71,7 +71,7 @@
 .related-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 20px; max-width: 720px; margin-left: auto; margin-right: auto; }
 .related-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 18px; text-decoration: none; display: block; }
 .related-card:hover { box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
-.related-card .tag { font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--rose); margin-bottom: 6px; display: block; }
+.related-card .tag { font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--rose-text); margin-bottom: 6px; display: block; }
 .related-card h4 { font-family: var(--serif); font-size: 16px; font-weight: 500; color: var(--dark); line-height: 1.35; }
 .checklist { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 22px 28px; margin: 24px 0; }
 .checklist h4 { font-family: var(--sans); font-size: 15px; font-weight: 500; color: var(--dark); margin-bottom: 12px; }
@@ -81,7 +81,7 @@
 <style>
 .breadcrumbs { max-width: var(--max-w); margin: 0 auto; padding: 14px 40px 0; font-size: 12px; color: var(--light); }
 .breadcrumbs a { color: var(--mid); text-decoration: none; }
-.breadcrumbs a:hover { color: var(--rose); }
+.breadcrumbs a:hover { color: var(--rose-text); }
 .breadcrumbs .sep { margin: 0 8px; color: var(--border); }
 .breadcrumbs .current { color: var(--dark); }
 @media (max-width: 768px) { .breadcrumbs { padding: 12px 20px 0; font-size: 11px; } }
@@ -116,7 +116,8 @@
 <body>
 
 <div id="nav-placeholder"></div>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep">/</span><a href="../blog.html">Resources</a><span class="sep">/</span><span class="current">Emergency Estate Planning: What to Do When You Have 48 Hours</span></nav>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span class="sep" aria-hidden="true">/</span><a href="../blog.html">Resources</a><span class="sep" aria-hidden="true">/</span><span class="current">Emergency Estate Planning: What to Do When You Have 48 Hours</span></nav>
+<main id="main-content" tabindex="-1">
 
 <div class="post-hero">
   <div class="container" style="max-width:760px">
@@ -182,7 +183,7 @@
   <h2>The 48-hour checklist</h2>
 
   <div class="checklist">
-    <h4>Hour 0: Call an attorney</h4>
+    <h4 role="heading" aria-level="3" role="heading">Hour 0: Call an attorney</h4>
     <ol>
       <li>Find an attorney who explicitly offers emergency estate planning. (Most don&rsquo;t.)</li>
       <li>Be clear and direct: state your deadline, your situation, and your state of residence.</li>
@@ -191,7 +192,7 @@
   </div>
 
   <div class="checklist">
-    <h4>Hours 1-4: Gather what you need</h4>
+    <h4 role="heading" aria-level="3" role="heading">Hours 1-4: Gather what you need</h4>
     <ol>
       <li>Decide who you want as decision-makers (primary and backup for both financial and medical)</li>
       <li>Decide who you want as guardian if you have minor children</li>
@@ -202,7 +203,7 @@
   </div>
 
   <div class="checklist">
-    <h4>Hours 4-24: Drafting</h4>
+    <h4 role="heading" aria-level="3" role="heading">Hours 4-24: Drafting</h4>
     <ol>
       <li>Your attorney drafts documents based on what you provided</li>
       <li>Expect to be available for follow-up questions by phone or text</li>
@@ -211,7 +212,7 @@
   </div>
 
   <div class="checklist">
-    <h4>Hours 24-48: Review and sign</h4>
+    <h4 role="heading" aria-level="3" role="heading">Hours 24-48: Review and sign</h4>
     <ol>
       <li>Review the documents on a video call, ask any questions before signing</li>
       <li>Coordinate witnesses (two adults not named in any of the documents)</li>
@@ -236,7 +237,7 @@
 
   <p>At Cooper Law, emergency planning is priced as a flat fee and delivered in <strong>48-72 hours</strong>. Two packages are available, a will-based emergency plan with all essential ancillary documents, and a trust-based emergency plan that adds a revocable trust and pour-over will. The rush itself doesn&rsquo;t change the price. You&rsquo;re paying for the work, not the urgency.</p>
 
-  <p>Both packages are flat fees, quoted the same day you call. Full details are on the <a href="../emergency.html" style="color:#E86A2C;font-weight:500">Estate Planning 911 page</a>.</p>
+  <p>Both packages are flat fees, quoted the same day you call. Full details are on the <a href="../emergency.html" style="color:#B8460E;font-weight:500">Estate Planning 911 page</a>.</p>
 
   <div class="post-callout">
     <p><strong>One important note about timelines:</strong> The 48-72 hour clock starts when intake is complete and the engagement letter is signed, not when you first call. If you have a Wednesday surgery, you want to be talking to an attorney by Sunday or Monday, not Tuesday afternoon. And for truly hard deadlines, please flag them up front so I can confirm I can meet your timeline before you engage.</p>
@@ -254,7 +255,7 @@
 
   <div class="post-cta">
     <h3>Have a deadline? Let&rsquo;s talk now.</h3>
-    <p>Call <strong><a href="tel:5027541351" style="color:#E86A2C">502-754-1351</a></strong> or submit the Estate Planning 911 intake form. Emergency requests are handled ahead of standard intake.</p>
+    <p>Call <strong><a href="tel:5027541351" style="color:#B8460E">502-754-1351</a></strong> or submit the Estate Planning 911 intake form. Emergency requests are handled ahead of standard intake.</p>
     <a href="../emergency.html" class="btn btn-rose">Estate Planning 911</a>
   </div>
 
@@ -289,10 +290,13 @@
   </div>
 </div>
 
+</main>
 <div id="footer-placeholder"></div>
 <script src="../js/components.js"></script>
 <script>
+// Fix nav paths for blog subdirectory
 document.addEventListener('DOMContentLoaded', () => {
+  // Update all nav links to be relative to root
   const navLinks = document.querySelectorAll('.nav-links a, .nav-cta-btn, .nav-mobile-menu a');
   navLinks.forEach(link => {
     const href = link.getAttribute('href');
@@ -301,4 +305,10 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
   const logoLink = document.querySelector('.nav-logo');
-  if (logoLink) logoLink.setAtt
+  if (logoLink) logoLink.setAttribute('href', '../index.html');
+  const logoImg = document.querySelector('.nav-logo img');
+  if (logoImg) logoImg.setAttribute('src', '../images/logo.svg');
+});
+</script>
+</body>
+</html>

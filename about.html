@@ -19,7 +19,7 @@
 <style>
 .breadcrumbs { max-width: var(--max-w); margin: 0 auto; padding: 14px 40px 0; font-size: 12px; color: var(--light); }
 .breadcrumbs a { color: var(--mid); text-decoration: none; }
-.breadcrumbs a:hover { color: var(--rose); }
+.breadcrumbs a:hover { color: var(--rose-text); }
 .breadcrumbs .sep { margin: 0 8px; color: var(--border); }
 .breadcrumbs .current { color: var(--dark); }
 @media (max-width: 768px) { .breadcrumbs { padding: 12px 20px 0; font-size: 11px; } }
@@ -28,7 +28,8 @@
 <body>
 
 <div id="nav-placeholder"></div>
-<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span class="current">About Allison Cooper</span></nav>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep" aria-hidden="true">/</span><span class="current">About Allison Cooper</span></nav>
+<main id="main-content" tabindex="-1">
 
 <section class="section">
   <div class="container">
@@ -86,9 +87,9 @@
     <h2>Three credentials. One plan that actually works.</h2>
     <p class="lead">Most people work with a separate attorney, CPA, and financial advisor, and hope those three people are talking to each other. At Cooper Law, all three perspectives are already in the room.</p>
     <div class="grid-3">
-      <div class="card rose-top"><h4>Your attorney sees the legal picture</h4><p>Who gets what. How assets transfer. Whether your documents hold up in court. What happens to your minor children. The formal legal structure of your plan.</p></div>
-      <div class="card rose-top"><h4>Your CPA sees the tax picture</h4><p>How assets are titled. Estate tax implications. Income tax considerations at death. Whether the structure of your plan creates unintended tax consequences.</p></div>
-      <div class="card rose-top"><h4>Your CFP&reg; sees the financial picture</h4><p>How your retirement accounts fit in. Whether beneficiary designations align with your plan. How wealth transfers to the next generation efficiently.</p></div>
+      <div class="card rose-top"><h4 role="heading" aria-level="3" role="heading">Your attorney sees the legal picture</h4><p>Who gets what. How assets transfer. Whether your documents hold up in court. What happens to your minor children. The formal legal structure of your plan.</p></div>
+      <div class="card rose-top"><h4 role="heading" aria-level="3" role="heading">Your CPA sees the tax picture</h4><p>How assets are titled. Estate tax implications. Income tax considerations at death. Whether the structure of your plan creates unintended tax consequences.</p></div>
+      <div class="card rose-top"><h4 role="heading" aria-level="3" role="heading">Your CFP&reg; sees the financial picture</h4><p>How your retirement accounts fit in. Whether beneficiary designations align with your plan. How wealth transfers to the next generation efficiently.</p></div>
     </div>
     <div class="callout" style="margin-top:20px;max-width:720px"><p>When one person holds all three lenses, the gaps disappear. You get a plan where the legal structure, the tax strategy, and the financial picture all speak the same language, because they were designed together.</p></div>
   </div>
@@ -114,6 +115,7 @@
   <a href="contact.html" class="btn btn-rose">Request a Consultation</a>
 </div>
 
+</main>
 <div id="footer-placeholder"></div>
 <script src="js/components.js"></script>
 </body>

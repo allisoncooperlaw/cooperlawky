@@ -20,6 +20,7 @@ function getPageName() {
   if (path.includes('about')) return 'about';
   if (path.includes('blog')) return 'blog';
   if (path.includes('contact')) return 'contact';
+  if (path.includes('medicaid-advisors')) return 'medicaid-advisors';
   if (path.includes('advisors')) return 'advisors';
   return 'home';
 }
@@ -38,14 +39,17 @@ function renderNav() {
     ] },
     { href: 'about.html', label: 'About', key: 'about' },
     { href: 'blog.html', label: 'Resources', key: 'blog' },
-    { href: 'advisors.html', label: 'Partners', key: 'advisors' },
+    { href: 'advisors.html', label: 'Partners', key: 'advisors', children: [
+      { href: 'advisors.html', label: 'Financial Advisors & Agents', key: 'advisors' },
+      { href: 'medicaid-advisors.html', label: 'Medicaid Advisers', key: 'medicaid-advisors' },
+    ] },
     { href: 'contact.html', label: 'Contact', key: 'contact' },
   ];
   const isCurrent = (l) => l.key === current || (l.children && l.children.some(c => c.key === current));
   const navHTML = `
-<nav class="site-nav">
+<nav class="site-nav" aria-label="Main">
   <div class="nav-inner">
-    <a class="nav-logo" href="${base}index.html">
+    <a class="nav-logo" href="${base}index.html" aria-label="Cooper Law home">
       ${navLogo(base)}
     </a>
     <div class="nav-links">
@@ -54,7 +58,7 @@ function renderNav() {
           return `<div class="nav-item has-dropdown">
       <a href="${base}${l.href}" class="${isCurrent(l) ? 'active' : ''}">${l.label} <span class="nav-caret" aria-hidden="true">&#9662;</span></a>
       <div class="nav-dropdown">
-        ${l.children.map(c => `<a href="${base}${c.href}" class="${c.key === current ? 'active' : ''}">${c.label}</a>`).join('')}
+        ${l.children.map(c => `<a href="${base}${c.href}" class="${c.key === current ? 'active' : ''}"${c.key === current ? ' aria-current="page"' : ''}>${c.label}</a>`).join('')}
       </div>
     </div>`;
         }
@@ -62,15 +66,15 @@ function renderNav() {
       }).join('')}
     </div>
     <a href="${base}contact.html" class="nav-cta-btn">Get Started</a>
-    <button class="nav-mobile-toggle" onclick="toggleMobileNav()" aria-label="Menu">
-      <svg width="22" height="22" viewBox="0 0 22 22" fill="none"><rect y="3" width="22" height="2" rx="1" fill="#666"/><rect y="10" width="22" height="2" rx="1" fill="#666"/><rect y="17" width="22" height="2" rx="1" fill="#666"/></svg>
+    <button class="nav-mobile-toggle" onclick="toggleMobileNav()" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">
+      <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true"><rect y="3" width="22" height="2" rx="1" fill="#666"/><rect y="10" width="22" height="2" rx="1" fill="#666"/><rect y="17" width="22" height="2" rx="1" fill="#666"/></svg>
     </button>
   </div>
   <div class="nav-mobile-menu" id="mobileMenu">
     ${links.map(l => {
       let html = `<a href="${base}${l.href}" class="${isCurrent(l) ? 'active' : ''}">${l.label}</a>`;
       if (l.children) {
-        html += l.children.filter(c => c.href !== l.href).map(c => `<a href="${base}${c.href}" class="mobile-sub ${c.key === current ? 'active' : ''}">${c.label}</a>`).join('');
+        html += l.children.filter(c => c.href !== l.href).map(c => `<a href="${base}${c.href}" class="mobile-sub ${c.key === current ? 'active' : ''}"${c.key === current ? ' aria-current="page"' : ''}>${c.label}</a>`).join('');
       }
       return html;
     }).join('')}
@@ -106,13 +110,14 @@ function renderFooter() {
     <div class="footer-right">
       &copy; 2026 Cooper Law, LLC<br>
       Licensed in Kentucky &bull; Indiana &bull; Ohio<br>
-      <a href="${base}advisors.html">For Financial Advisors &amp; Agents</a><br>
+      <a href="${base}advisors.html" style="display:inline-block;padding:4px 0">For Financial Advisors &amp; Agents</a><br>
+      <a href="${base}medicaid-advisors.html" style="display:inline-block;padding:4px 0">For Medicaid Advisers</a><br>
       <a href="${base}privacy.html">Privacy Policy</a> &bull; <a href="${base}terms.html">Terms of Use</a> &bull; <a href="${base}accessibility.html">Accessibility</a> &bull; <a href="mailto:allison@cooperlawky.com?subject=Website%20Accessibility%20Issue">Report an issue</a>
     </div>
   </div>
   <div style="border-top:1px solid var(--border);margin-top:16px;padding-top:14px;max-width:var(--max-w);margin-left:auto;margin-right:auto">
     <p style="font-size:11px;font-weight:500;letter-spacing:0.08em;text-transform:uppercase;color:var(--light);margin:0 0 6px">Estate planning service areas</p>
-    <p style="font-size:12px;color:var(--mid);margin:0;line-height:1.9">
+    <p class="footer-areas" style="font-size:12px;color:var(--mid);margin:0;line-height:2.2">
       ${cities.map(c => `<a href="${base}${c.href}" style="color:var(--mid)">${c.label}</a>`).join(' &bull; ')} &bull; serving families across Kentucky, Indiana &amp; Ohio
     </p>
   </div>
@@ -127,18 +132,26 @@ function renderFooter() {
 
 function toggleMobileNav() {
   const menu = document.getElementById('mobileMenu');
-  menu.style.display = menu.style.display === 'flex' ? 'none' : 'flex';
+  const open = menu.style.display !== 'flex';
+  menu.style.display = open ? 'flex' : 'none';
+  document.querySelector('.nav-mobile-toggle').setAttribute('aria-expanded', String(open));
 }
 
 // Form handling via Formspree
 function setupForm(formId, successId, endpoint) {
   const form = document.getElementById(formId);
   if (!form) return;
+  // Spoken status for screen readers
+  const status = document.createElement('p');
+  status.setAttribute('role', 'status');
+  status.className = 'form-status';
+  form.appendChild(status);
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     const btn = form.querySelector('.form-submit');
     const originalText = btn.textContent;
     btn.textContent = 'Sending...';
+    status.textContent = '';
     btn.disabled = true;
     try {
       const data = new FormData(form);
@@ -149,13 +162,18 @@ function setupForm(formId, successId, endpoint) {
       });
       if (res.ok) {
         form.style.display = 'none';
-        document.getElementById(successId).style.display = 'block';
+        const success = document.getElementById(successId);
+        success.style.display = 'block';
+        success.setAttribute('tabindex', '-1');
+        success.focus();
       } else {
-        btn.textContent = 'Something went wrong. Please email allison@cooperlawky.com';
+        btn.textContent = originalText;
+        status.textContent = 'That didn\u2019t go through. Please try again, or email allison@cooperlawky.com.';
         btn.disabled = false;
       }
     } catch {
-      btn.textContent = 'Something went wrong. Please email allison@cooperlawky.com';
+      btn.textContent = originalText;
+        status.textContent = 'That didn\u2019t go through. Please try again, or email allison@cooperlawky.com.';
       btn.disabled = false;
     }
   });
@@ -183,10 +201,12 @@ mobileStyle.textContent = `
   .nav-item.has-dropdown:focus-within .nav-dropdown {
     opacity: 1; visibility: visible; transform: translateX(-50%) translateY(0);
   }
+  .nav-item.has-dropdown.closed .nav-dropdown { opacity: 0; visibility: hidden; }
+  .form-status { font-size: 14px; color: #A3241B; font-weight: 500; margin-top: 10px; }
   .nav-dropdown a {
     font-size: 13px; color: var(--mid); padding: 9px 14px; border-radius: 7px; white-space: nowrap; transition: background .12s, color .12s;
   }
-  .nav-dropdown a:hover, .nav-dropdown a.active { color: var(--rose); background: var(--rose-light); }
+  .nav-dropdown a:hover, .nav-dropdown a.active { color: var(--rose-text); background: var(--rose-light); }
 
   .nav-mobile-menu {
     flex-direction: column; padding: 16px 24px 20px;
@@ -197,7 +217,8 @@ mobileStyle.textContent = `
     padding: 10px 0; font-size: 15px; color: var(--mid);
     border-bottom: 1px solid var(--border-light);
   }
-  .nav-mobile-menu a.active { color: var(--rose); }
+  .nav-mobile-menu a.btn { color: #fff; text-align: center; }
+  .nav-mobile-menu a.active { color: var(--rose-text); }
   .nav-mobile-menu a.mobile-sub {
     padding-left: 16px; font-size: 14px; color: var(--light);
   }
@@ -214,7 +235,7 @@ function injectSkipLink() {
   skipLink.id = 'skip-to-content-link';
   skipLink.href = '#main-content';
   skipLink.textContent = 'Skip to main content';
-  skipLink.style.cssText = 'position:absolute;left:-9999px;top:0;z-index:9999;padding:12px 18px;background:var(--rose);color:#fff;text-decoration:none;font-family:var(--sans);font-size:14px;font-weight:500;border-radius:0 0 8px 0;';
+  skipLink.style.cssText = 'position:absolute;left:-9999px;top:0;z-index:9999;padding:12px 18px;background:var(--rose-text);color:#fff;text-decoration:none;font-family:var(--sans);font-size:14px;font-weight:500;border-radius:0 0 8px 0;';
   skipLink.addEventListener('focus', () => {
     skipLink.style.left = '0';
   });
@@ -237,6 +258,26 @@ function injectSkipLink() {
     }
   }
 }
+
+// Escape closes an open menu
+document.addEventListener('keydown', (e) => {
+  if (e.key !== 'Escape') return;
+  const menu = document.getElementById('mobileMenu');
+  if (menu && menu.style.display === 'flex') {
+    toggleMobileNav();
+    document.querySelector('.nav-mobile-toggle').focus();
+  }
+  const item = document.activeElement && document.activeElement.closest('.has-dropdown');
+  const top = item && item.querySelector(':scope > a');
+  document.querySelectorAll('.has-dropdown').forEach(d => d.classList.add('closed'));
+  if (top) top.focus();
+});
+document.addEventListener('focusin', (e) => {
+  document.querySelectorAll('.has-dropdown.closed').forEach(d => { if (!d.contains(e.target)) d.classList.remove('closed'); });
+});
+document.addEventListener('mouseover', (e) => {
+  if (!e.target.closest('.has-dropdown')) document.querySelectorAll('.has-dropdown.closed').forEach(d => d.classList.remove('closed'));
+});
 
 // Init
 document.addEventListener('DOMContentLoaded', () => {

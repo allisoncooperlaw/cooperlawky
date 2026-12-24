@@ -43,7 +43,7 @@
 <link rel="stylesheet" href="../css/style.css">
 <style>
 .post-hero { padding: 52px 0 40px; background: var(--warm-white); border-bottom: 1px solid var(--border-light); }
-.post-tag { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rose); margin-bottom: 12px; display: block; }
+.post-tag { font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--rose-text); margin-bottom: 12px; display: block; }
 .post-title { font-family: var(--serif); font-size: clamp(26px, 4vw, 42px); font-weight: 500; line-height: 1.25; margin-bottom: 12px; color: var(--dark); max-width: 720px; }
 .post-subtitle { font-size: 16px; color: var(--mid); line-height: 1.7; max-width: 640px; margin-bottom: 20px; }
 .post-meta { font-size: 12px; color: var(--light); display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
@@ -71,7 +71,7 @@
 .related-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 20px; max-width: 720px; margin-left: auto; margin-right: auto; }
 .related-card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 18px; text-decoration: none; display: block; }
 .related-card:hover { box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
-.related-card .tag { font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--rose); margin-bottom: 6px; display: block; }
+.related-card .tag { font-size: 10px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--rose-text); margin-bottom: 6px; display: block; }
 .related-card h4 { font-family: var(--serif); font-size: 16px; font-weight: 500; color: var(--dark); line-height: 1.35; }
 @media (max-width: 700px) {
   .post-body { padding: 32px 20px; }
@@ -82,7 +82,7 @@
 <style>
 .breadcrumbs { max-width: var(--max-w); margin: 0 auto; padding: 14px 40px 0; font-size: 12px; color: var(--light); }
 .breadcrumbs a { color: var(--mid); text-decoration: none; }
-.breadcrumbs a:hover { color: var(--rose); }
+.breadcrumbs a:hover { color: var(--rose-text); }
 .breadcrumbs .sep { margin: 0 8px; color: var(--border); }
 .breadcrumbs .current { color: var(--dark); }
 @media (max-width: 768px) { .breadcrumbs { padding: 12px 20px 0; font-size: 11px; } }
@@ -117,6 +117,7 @@
 <body>
 
 <div id="nav-placeholder" data-base="../"></div>
+<main id="main-content" tabindex="-1">
 
 <div class="post-hero">
   <div class="container">
@@ -207,7 +208,7 @@
 
   <h2>What unfunded trusts actually cost families</h2>
 
-  <p>Probate in Kentucky, Indiana, and Ohio typically costs 2-4% of the estate in fees: court costs, executor fees, and attorney fees. On a $500,000 estate, that&rsquo;s $10,000 to $20,000. It also takes six months to two years, and it&rsquo;s a public process.</p>
+  <p>Probate comes with court costs, attorney fees, and pay for the executor. State law gives a sense of scale. Kentucky allows an executor up to 5% of the estate, not counting real estate. Ohio uses a sliding scale that starts at 4%. Indiana leaves the amount to the court. A full probate also often takes six months or more, and the will becomes public. You can <a href="../probate-cost-calculator.html" style="color:var(--rose-text);font-weight:500">see the executor numbers for your own estate here</a>.</p>
 
   <p>The entire point of creating a revocable trust is to avoid that process. But if the trust doesn&rsquo;t own the assets, the assets still go through probate. Your family pays those fees and waits that time despite the fact that a trust existed, and you paid for it.</p>
 
@@ -250,6 +251,7 @@
   </div>
 </div>
 
+</main>
 <div id="footer-placeholder"></div>
 <script src="../js/components.js"></script>
 <script>
