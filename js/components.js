@@ -3,6 +3,11 @@
    Nav, Footer, and utilities
    ============================================= */
 
+/* OFFICE ADDRESS: this is the only place it appears on the whole website.
+   If you move, change the text between the quotes and every page updates.
+   Indiana and Ohio advertising rules (Rule 7.2(c)) call for an office address. */
+const OFFICE_ADDRESS = '9200 Shelbyville Road, #600, Louisville, KY 40222';
+
 const navLogo = (base) => `<img src="${base}images/logo.svg" alt="Cooper Law" style="height:90px;width:auto;display:block;">`;
 
 function getPageName() {
@@ -92,7 +97,6 @@ function renderFooter() {
       <div>
         <div class="footer-logo-name">Cooper Law, LLC</div>
         <div class="footer-details">
-          9200 Shelbyville Road, #600 &bull; Louisville, KY 40222<br>
           <a href="tel:5027541351">502-754-1351</a> &bull;
           <a href="mailto:allison@cooperlawky.com">allison@cooperlawky.com</a>
         </div>
@@ -114,7 +118,7 @@ function renderFooter() {
   </div>
   <div style="border-top:1px solid var(--border);margin-top:16px;padding-top:14px;max-width:var(--max-w);margin-left:auto;margin-right:auto">
     <p style="font-size:10px;color:var(--light);line-height:1.7;margin:0;text-align:center">
-      <strong style="color:var(--light)">Attorney Advertising.</strong> This website is for informational purposes only and does not constitute legal advice. The information contained on this site does not create an attorney-client relationship. Cooper Law, LLC is licensed to practice law in Kentucky, Indiana, and Ohio only. Do not act or refrain from acting based on anything you read on this site without seeking qualified legal counsel. Past results do not guarantee similar outcomes.
+      <strong style="color:var(--light)">Attorney Advertising.</strong> This website is for informational purposes only and does not constitute legal advice. The information contained on this site does not create an attorney-client relationship. Cooper Law, LLC is licensed to practice law in Kentucky, Indiana, and Ohio only. Do not act or refrain from acting based on anything you read on this site without seeking qualified legal counsel. Past results do not guarantee similar outcomes. Responsible for this content: Allison Cooper, Cooper Law, LLC, ${OFFICE_ADDRESS}.
     </p>
   </div>
 </footer>`;
